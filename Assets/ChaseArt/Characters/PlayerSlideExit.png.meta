@@ -1,0 +1,137 @@
+fileFormatVersion: 2
+guid: 295ff8ca90b45622e6e5a27ad3c438f0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 145640149488588007
+    second: PlayerSlideExit_00
+  - first:
+      213: 815621233702089900
+    second: PlayerSlideExit_01
+  - first:
+      213: 1003658499119224895
+    second: PlayerSlideExit_02
+  - first:
+      213: 938403324945064828
+    second: PlayerSlideExit_03
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.08928571428571429}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayerSlideExit_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79223a52d55310976332c6cb9f21a3ba
+      internalID: 145640149488588007
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerSlideExit_01
+      rect: {serializedVersion: 2, x: 48, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22c1699c134a8f9ce92e89fcb1e1dcb9
+      internalID: 815621233702089900
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerSlideExit_02
+      rect: {serializedVersion: 2, x: 96, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fff337891e4835531f4549fb381112a
+      internalID: 1003658499119224895
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerSlideExit_03
+      rect: {serializedVersion: 2, x: 144, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 168260ff4a3baaa56b99698eb689dbfd
+      internalID: 938403324945064828
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 480044b883afda50cc5aac72a75fe57d
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      PlayerSlideExit_00: 145640149488588007
+      PlayerSlideExit_01: 815621233702089900
+      PlayerSlideExit_02: 1003658499119224895
+      PlayerSlideExit_03: 938403324945064828
+  assetBundleName:
+  assetBundleVariant:

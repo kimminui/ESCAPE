@@ -1,0 +1,137 @@
+fileFormatVersion: 2
+guid: 052f26101f19390e75fc3133872404a1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 626011911936675006
+    second: SpeedShoeEffect_00
+  - first:
+      213: 440804133351112927
+    second: SpeedShoeEffect_01
+  - first:
+      213: 807746426333545002
+    second: SpeedShoeEffect_02
+  - first:
+      213: 472421529312440151
+    second: SpeedShoeEffect_03
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.65, y: 0.0625}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpeedShoeEffect_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 40, height: 32}
+      alignment: 9
+      pivot: {x: 0.65, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cee9ade7ab2a36c2754213e2b32cc6c6
+      internalID: 626011911936675006
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeedShoeEffect_01
+      rect: {serializedVersion: 2, x: 40, y: 0, width: 40, height: 32}
+      alignment: 9
+      pivot: {x: 0.65, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c204bef3fc69cac17243102f5667bddf
+      internalID: 440804133351112927
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeedShoeEffect_02
+      rect: {serializedVersion: 2, x: 80, y: 0, width: 40, height: 32}
+      alignment: 9
+      pivot: {x: 0.65, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17593a48596ee6f122e0e9a3e4ca0e55
+      internalID: 807746426333545002
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpeedShoeEffect_03
+      rect: {serializedVersion: 2, x: 120, y: 0, width: 40, height: 32}
+      alignment: 9
+      pivot: {x: 0.65, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38f657f250293fabe84b7e216b1b79aa
+      internalID: 472421529312440151
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 3e82e6e90790fd0af122e821c30b232c
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      SpeedShoeEffect_00: 626011911936675006
+      SpeedShoeEffect_01: 440804133351112927
+      SpeedShoeEffect_02: 807746426333545002
+      SpeedShoeEffect_03: 472421529312440151
+  assetBundleName:
+  assetBundleVariant:

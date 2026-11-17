@@ -1,0 +1,137 @@
+fileFormatVersion: 2
+guid: 4f738c02c2c6758c8b972c114625821b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 52752114967531905
+    second: SpringShoeEffect_00
+  - first:
+      213: 714715789497984679
+    second: SpringShoeEffect_01
+  - first:
+      213: 752144277331446512
+    second: SpringShoeEffect_02
+  - first:
+      213: 141650871315494505
+    second: SpringShoeEffect_03
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.0625}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpringShoeEffect_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 40, height: 32}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fbd70ec3c4758afb56944ea506b1743
+      internalID: 52752114967531905
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpringShoeEffect_01
+      rect: {serializedVersion: 2, x: 40, y: 0, width: 40, height: 32}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6b901fb995de940f4eab9826e801302
+      internalID: 714715789497984679
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpringShoeEffect_02
+      rect: {serializedVersion: 2, x: 80, y: 0, width: 40, height: 32}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66c1b6a82057ef6b98d7e300e01004ca
+      internalID: 752144277331446512
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpringShoeEffect_03
+      rect: {serializedVersion: 2, x: 120, y: 0, width: 40, height: 32}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4b9c0f7093d269dd26b9b70ae237f20
+      internalID: 141650871315494505
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: ef7004ced7f60bd6b6115ffbe888bcc7
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      SpringShoeEffect_00: 52752114967531905
+      SpringShoeEffect_01: 714715789497984679
+      SpringShoeEffect_02: 752144277331446512
+      SpringShoeEffect_03: 141650871315494505
+  assetBundleName:
+  assetBundleVariant:

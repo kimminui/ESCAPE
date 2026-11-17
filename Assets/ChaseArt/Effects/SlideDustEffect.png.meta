@@ -1,0 +1,137 @@
+fileFormatVersion: 2
+guid: 6eac3cf5c29aa852c276e9c119069986
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 240961298078509163
+    second: SlideDustEffect_00
+  - first:
+      213: 194715058116916605
+    second: SlideDustEffect_01
+  - first:
+      213: 262218154820427874
+    second: SlideDustEffect_02
+  - first:
+      213: 399261937308905074
+    second: SlideDustEffect_03
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.7, y: 0.0625}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SlideDustEffect_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 40, height: 32}
+      alignment: 9
+      pivot: {x: 0.7, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59d46702f5278ed352be40e394d1d7ea
+      internalID: 240961298078509163
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlideDustEffect_01
+      rect: {serializedVersion: 2, x: 40, y: 0, width: 40, height: 32}
+      alignment: 9
+      pivot: {x: 0.7, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d14132e65db34b85a78667299ae6afbf
+      internalID: 194715058116916605
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlideDustEffect_02
+      rect: {serializedVersion: 2, x: 80, y: 0, width: 40, height: 32}
+      alignment: 9
+      pivot: {x: 0.7, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a04336f0f13f9b564b613fc544b7014f
+      internalID: 262218154820427874
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlideDustEffect_03
+      rect: {serializedVersion: 2, x: 120, y: 0, width: 40, height: 32}
+      alignment: 9
+      pivot: {x: 0.7, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ac799d38f6fa3e8fe0b0fc861fceeda
+      internalID: 399261937308905074
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 19ab34059e66e139c4146934801d6127
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      SlideDustEffect_00: 240961298078509163
+      SlideDustEffect_01: 194715058116916605
+      SlideDustEffect_02: 262218154820427874
+      SlideDustEffect_03: 399261937308905074
+  assetBundleName:
+  assetBundleVariant:

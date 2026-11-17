@@ -1,0 +1,137 @@
+fileFormatVersion: 2
+guid: 7fd1cd80b47d8abf2572974e7a032bc9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 339613674454325456
+    second: PursuitWarningEffect_00
+  - first:
+      213: 1108091903986395311
+    second: PursuitWarningEffect_01
+  - first:
+      213: 1131464051084187653
+    second: PursuitWarningEffect_02
+  - first:
+      213: 482430294027070743
+    second: PursuitWarningEffect_03
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PursuitWarningEffect_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 32, height: 32}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41aa0e39a22d7629bf699527c27682d3
+      internalID: 339613674454325456
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PursuitWarningEffect_01
+      rect: {serializedVersion: 2, x: 32, y: 0, width: 32, height: 32}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecd09d80dd4b79e7349c8f5526f9559d
+      internalID: 1108091903986395311
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PursuitWarningEffect_02
+      rect: {serializedVersion: 2, x: 64, y: 0, width: 32, height: 32}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1700d0801fa3a869be5dc618f5dc53e7
+      internalID: 1131464051084187653
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PursuitWarningEffect_03
+      rect: {serializedVersion: 2, x: 96, y: 0, width: 32, height: 32}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 721a09bbf9363e8857c58fb204ca2f14
+      internalID: 482430294027070743
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 7467928ea62c450fb559f8cd53c42209
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      PursuitWarningEffect_00: 339613674454325456
+      PursuitWarningEffect_01: 1108091903986395311
+      PursuitWarningEffect_02: 1131464051084187653
+      PursuitWarningEffect_03: 482430294027070743
+  assetBundleName:
+  assetBundleVariant:
