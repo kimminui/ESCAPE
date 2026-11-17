@@ -21,10 +21,41 @@
 - 커밋 하나에는 한 가지 목적을 담는다. 유형은 `feat`(기능), `fix`(버그), `refactor`(동작을 유지하는 구조 변경), `docs`(문서), `test`(테스트), `chore`(설정·도구)를 쓴다. 커밋과 PR의 변경 내용은 한국어로 적는다.
 - 코드와 에셋 이름은 역할이 드러나는 영어로 작성한다. C# 클래스·메서드·프로퍼티와 씬·프리팹은 `PascalCase`, 지역 변수·매개변수는 `camelCase`를 사용한다. `MonoBehaviour` 클래스명과 스크립트 파일명은 `DoorController`와 `DoorController.cs`처럼 일치시킨다.
 
+## C# 코드 스타일
+
+- 새 C# 코드는 공백 4칸으로 들여쓰고, 블록의 여는 중괄호를 다음 줄에 둔다. 접근 제한자를 지정할 수 있는 타입과 멤버에 `public`, `private`, `internal` 등 해당 제한자를 명시한다. 비공개 필드 이름은 `camelCase`로 작성한다.
+- 다른 클래스에서 호출하는 공유 메서드의 사용 조건과 결과는 `///` XML 문서 주석에 적는다. `<summary>`에는 동작과 호출 조건, `<param>`에는 매개변수 이름과 전달할 값, `<returns>`에는 반환값의 의미를 적는다. 일반 `//` 주석에는 코드만으로 알기 어려운 구현 의도나 제약의 이유를 남긴다. [Microsoft XML 문서 주석](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/xmldoc/recommended-tags)
+
+```csharp
+public sealed class Door
+{
+    private readonly string requiredKeyId = "storage-room";
+    private bool isOpen;
+
+    /// <summary>문이 닫혀 있고 열쇠 ID가 일치하면 문을 연다.</summary>
+    /// <param name="keyId">플레이어가 사용한 열쇠의 ID.</param>
+    /// <returns>문을 새로 열었으면 <c>true</c>, 이미 열려 있거나 열쇠가 다르면 <c>false</c>.</returns>
+    public bool TryOpen(string keyId)
+    {
+        if (isOpen || keyId != requiredKeyId)
+        {
+            return false;
+        }
+
+        isOpen = true;
+        return true;
+    }
+}
+```
+
 ## Unity 변경
 
 - Unity Editor는 `ProjectSettings/ProjectVersion.txt`에 지정된 버전을 사용한다. Unity 버전, `ProjectSettings/`, `Packages/` 변경은 수정 전에 이슈 범위에 명시한다.
 - 같은 씬이나 프리팹의 수정은 이슈에서 조율해 한 번에 한 명이 맡는다. 수정 후에는 관련 오브젝트의 Inspector 참조와 동작을 확인한다.
+- Inspector에서 설정하는 참조와 값은 `[SerializeField] private` 필드에 둔다. 기존 직렬화 필드의 이름을 바꿀 때는 새 필드에 `[FormerlySerializedAs("이전필드명")]`을 붙인다. 컴파일이 끝나면 관련 씬과 프리팹을 열고 Inspector에서 기존 오브젝트 참조와 설정값이 유지됐는지 확인한다. 씬에 배치된 프리팹 인스턴스의 Override 값도 확인한다. [Unity 필드 이름 변경 API](https://docs.unity.com/en-us/engine/6000.3/script-reference/unityengine/serialization/formerlyserializedasattribute)
+- 공통 변경은 프리팹 원본에 반영하고, 특정 씬 인스턴스에만 필요한 변경은 해당 인스턴스의 Override로 저장한다. 인스턴스에서 원본으로 변경을 반영할 때는 Inspector의 `Overrides`에서 적용 대상 프리팹과 항목을 확인한 뒤 필요한 항목만 `Apply`한다. [Unity 프리팹 Override](https://docs.unity.com/en-us/engine/6000.3/manual/working-with-gameobjects/prefabs/override/prefab-instance-overrides)
+- 같은 GameObject의 컴포넌트가 필요하면 `Awake`에서 `GetComponent`로 찾아 참조를 보관한다. 활성 상태에서 사용하는 이벤트는 `OnEnable`에서 구독하고 `OnDisable`에서 같은 핸들러의 구독을 해제한다.
+- `UnityEditor`를 사용하는 도구 스크립트는 해당 기능의 `Editor` 폴더에 둔다. 플레이어 입력은 `Assets/InputSystem_Actions.inputactions`의 `Player` 액션 맵에 정의된 액션과 바인딩을 재사용한다.
 - 에셋을 추가·이동·이름 변경·삭제할 때 `.meta`를 함께 반영한다. 이동과 이름 변경은 기존 `.meta`와 GUID를 보존한다. `Library/`, `Temp/`, `Logs/`, `UserSettings/` 등 생성 파일과 개인 설정은 커밋 대상에서 제외한다.
 
 ## 검증과 PR
