@@ -7,6 +7,13 @@ namespace Escape.MovementPrototype
     [RequireComponent(typeof(Rigidbody2D), typeof(BoxCollider2D), typeof(SpriteRenderer))]
     public sealed class PrototypeRunner : MonoBehaviour
     {
+        private enum RunResult
+        {
+            Running,
+            Finished,
+            Caught
+        }
+
         private static readonly ContactFilter2D SolidContacts = new() { useTriggers = false };
 
         [SerializeField] private PrototypeInput input;
@@ -21,6 +28,7 @@ namespace Escape.MovementPrototype
         [SerializeField] private Sprite doubleJumpSprite;
         [SerializeField] private Sprite fallSprite;
         [SerializeField] private Sprite[] slideSprites = Array.Empty<Sprite>();
+        [SerializeField] private Sprite[] caughtSprites = Array.Empty<Sprite>();
 
         private readonly List<ContactPoint2D> groundContacts = new(4);
         private readonly List<Collider2D> overheadOverlaps = new(4);
@@ -31,8 +39,16 @@ namespace Escape.MovementPrototype
         private int jumpsUsed;
         private bool isGrounded;
         private bool isSliding;
+        private RunResult result;
+        private float caughtAt;
 
-        public bool IsFinished { get; private set; }
+        public bool IsFinished => result == RunResult.Finished;
+
+        /// <summary>완주 또는 포획으로 주행이 끝났는지 나타낸다.</summary>
+        public bool HasEnded => result != RunResult.Running;
+
+        /// <summary>러너가 막히지 않았을 때 자동 전진하는 속도. 추격자가 같은 속도로 따라올 때 읽는다.</summary>
+        public float RunSpeed => runSpeed;
 
         private void Awake()
         {
@@ -51,29 +67,47 @@ namespace Escape.MovementPrototype
                 jumpsUsed = 0;
             }
 
-            UpdateSlide(!IsFinished && input.SlideHeld);
+            UpdateSlide(!HasEnded && input.SlideHeld);
             bool jumpRequested = input.ConsumeJump();
-            if (!IsFinished && jumpRequested && !isSliding && (isGrounded || jumpsUsed == 1))
+            if (!HasEnded && jumpRequested && !isSliding && (isGrounded || jumpsUsed == 1))
             {
                 velocity.y = jumpSpeed;
                 jumpsUsed++;
                 isGrounded = false;
             }
 
-            velocity.x = IsFinished ? 0f : runSpeed;
+            velocity.x = HasEnded ? 0f : runSpeed;
             body.linearVelocity = velocity;
         }
 
-        /// <summary>출구에 도달한 러너의 완주를 기록하고 자동 전진을 멈춘다.</summary>
-        /// <returns>이번 호출로 완주했으면 <c>true</c>, 이미 완주했으면 <c>false</c>.</returns>
+        /// <summary>주행 중 출구에 도달한 러너의 완주를 기록하고 자동 전진을 멈춘다.</summary>
+        /// <returns>이번 호출로 완주했으면 <c>true</c>, 이미 주행이 끝났으면 <c>false</c>.</returns>
         public bool TryFinish()
         {
-            if (IsFinished)
+            return TryEnd(RunResult.Finished);
+        }
+
+        /// <summary>주행 중 몬스터의 포획 범위에 닿은 러너의 포획을 기록하고 자동 전진을 멈춘다.</summary>
+        /// <returns>이번 호출로 포획됐으면 <c>true</c>, 이미 주행이 끝났으면 <c>false</c>.</returns>
+        public bool TryCatch()
+        {
+            if (!TryEnd(RunResult.Caught))
             {
                 return false;
             }
 
-            IsFinished = true;
+            caughtAt = Time.time;
+            return true;
+        }
+
+        private bool TryEnd(RunResult finalResult)
+        {
+            if (HasEnded)
+            {
+                return false;
+            }
+
+            result = finalResult;
             body.linearVelocityX = 0f;
             return true;
         }
@@ -147,6 +181,17 @@ namespace Escape.MovementPrototype
 
         private Sprite GetCurrentSprite()
         {
+            if (result == RunResult.Caught)
+            {
+                if (caughtSprites.Length == 0)
+                {
+                    return idleSprite;
+                }
+
+                int frame = Mathf.FloorToInt((Time.time - caughtAt) * 10f);
+                return caughtSprites[Mathf.Min(frame, caughtSprites.Length - 1)];
+            }
+
             if (isSliding)
             {
                 return GetLoopFrame(slideSprites, 8f);
