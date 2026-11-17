@@ -1,0 +1,2478 @@
+{
+  "stages": [
+    {
+      "title": "Intake",
+      "items": [
+        {
+          "name": "IntakeFar",
+          "x": -560,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "IntakeFar",
+          "x": 80,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "IntakeFar",
+          "x": 720,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "IntakeMid",
+          "x": -560,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "IntakeMid",
+          "x": 80,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "IntakeMid",
+          "x": 720,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "IntakeNear",
+          "x": -560,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "IntakeNear",
+          "x": 80,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "IntakeNear",
+          "x": 720,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "GroundLeft",
+          "x": 0,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 32,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 64,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 96,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 128,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 160,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 192,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 224,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 256,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 288,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 320,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 352,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 384,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 416,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 448,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 480,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 512,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 544,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 576,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 608,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 640,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 672,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 704,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 736,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundRight",
+          "x": 768,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 0,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 32,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 64,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 96,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 128,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 160,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 192,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 224,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 256,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 288,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 320,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 352,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 384,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 416,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 448,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 480,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 512,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 544,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 576,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 608,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 640,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 672,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 704,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 736,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 768,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 0,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 32,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 64,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 96,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 128,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 160,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 192,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 224,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 256,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 288,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 320,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 352,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 384,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 416,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 448,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 480,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 512,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 544,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 576,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 608,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 640,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 672,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 704,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 736,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 768,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "CheckpointActive",
+          "x": 147,
+          "y": 270,
+          "frame": 0,
+          "anchor": true,
+          "flip": false
+        },
+        {
+          "name": "JumpCrate",
+          "x": 327,
+          "y": 238,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "SlideShutter",
+          "x": 511,
+          "y": 206,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "ExitOpen",
+          "x": 713,
+          "y": 270,
+          "frame": 0,
+          "anchor": true,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 292,
+          "y": 218,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 316,
+          "y": 197,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 344,
+          "y": 187,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 372,
+          "y": 197,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 397,
+          "y": 218,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 524,
+          "y": 249,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 551,
+          "y": 249,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 578,
+          "y": 249,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "SpeedShoe",
+          "x": 440,
+          "y": 246,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        }
+      ],
+      "number": 1
+    },
+    {
+      "title": "Lift Shaft",
+      "items": [
+        {
+          "name": "ShaftFar",
+          "x": -560,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "ShaftFar",
+          "x": 80,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "ShaftFar",
+          "x": 720,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "ShaftMid",
+          "x": -560,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "ShaftMid",
+          "x": 80,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "ShaftMid",
+          "x": 720,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "ShaftNear",
+          "x": -560,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "ShaftNear",
+          "x": 80,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "ShaftNear",
+          "x": 720,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "GroundLeft",
+          "x": 0,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 32,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 64,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 96,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 128,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 160,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 192,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 224,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 256,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 288,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 320,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 352,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 384,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 416,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 448,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 480,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 512,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 544,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 576,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 608,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 640,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 672,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 704,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 736,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundRight",
+          "x": 768,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 0,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 32,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 64,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 96,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 128,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 160,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 192,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 224,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 256,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 288,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 320,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 352,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 384,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 416,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 448,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 480,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 512,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 544,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 576,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 608,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 640,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 672,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 704,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 736,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 768,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 0,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 32,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 64,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 96,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 128,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 160,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 192,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 224,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 256,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 288,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 320,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 352,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 384,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 416,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 448,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 480,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 512,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 544,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 576,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 608,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 640,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 672,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 704,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 736,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 768,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "CheckpointInactive",
+          "x": 147,
+          "y": 270,
+          "frame": 0,
+          "anchor": true,
+          "flip": false
+        },
+        {
+          "name": "JumpCrate",
+          "x": 284,
+          "y": 238,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 316,
+          "y": 238,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "JumpStep",
+          "x": 316,
+          "y": 206,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 348,
+          "y": 238,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 348,
+          "y": 206,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "JumpStep",
+          "x": 348,
+          "y": 174,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "JumpStep",
+          "x": 380,
+          "y": 174,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "JumpStep",
+          "x": 412,
+          "y": 174,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "SlideShutter",
+          "x": 522,
+          "y": 206,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "ExitClosed",
+          "x": 728,
+          "y": 270,
+          "frame": 0,
+          "anchor": true,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 303,
+          "y": 207,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 331,
+          "y": 176,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 362,
+          "y": 143,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 394,
+          "y": 129,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 427,
+          "y": 138,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 456,
+          "y": 159,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 484,
+          "y": 189,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "SpringShoe",
+          "x": 240,
+          "y": 246,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        }
+      ],
+      "number": 2
+    },
+    {
+      "title": "Filters",
+      "items": [
+        {
+          "name": "FiltersFar",
+          "x": -560,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "FiltersFar",
+          "x": 80,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "FiltersFar",
+          "x": 720,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "FiltersMid",
+          "x": -560,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "FiltersMid",
+          "x": 80,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "FiltersMid",
+          "x": 720,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "FiltersNear",
+          "x": -560,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "FiltersNear",
+          "x": 80,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "FiltersNear",
+          "x": 720,
+          "y": 0,
+          "frame": 0,
+          "anchor": false,
+          "flip": true
+        },
+        {
+          "name": "GroundLeft",
+          "x": 0,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 32,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 64,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 96,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 128,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 160,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 192,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 224,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 256,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 288,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 320,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 352,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 384,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 416,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 448,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 480,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 512,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 544,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 576,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 608,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 640,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 672,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 704,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundTop",
+          "x": 736,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundRight",
+          "x": 768,
+          "y": 270,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 0,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 32,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 64,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 96,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 128,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 160,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 192,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 224,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 256,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 288,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 320,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 352,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 384,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 416,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 448,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 480,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 512,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 544,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 576,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 608,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 640,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 672,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 704,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 736,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 768,
+          "y": 302,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 0,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 32,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 64,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 96,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 128,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 160,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 192,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 224,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 256,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 288,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 320,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 352,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 384,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 416,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 448,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 480,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 512,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 544,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 576,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 608,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 640,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 672,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 704,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 736,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "GroundFill",
+          "x": 768,
+          "y": 334,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "JumpCrate",
+          "x": 256,
+          "y": 238,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "SlideShutter",
+          "x": 448,
+          "y": 206,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "SlideShutter",
+          "x": 632,
+          "y": 206,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "CheckpointActive",
+          "x": 143,
+          "y": 270,
+          "frame": 0,
+          "anchor": true,
+          "flip": false
+        },
+        {
+          "name": "ExitOpen",
+          "x": 768,
+          "y": 270,
+          "frame": 0,
+          "anchor": true,
+          "flip": false
+        },
+        {
+          "name": "StickyLeft",
+          "x": 328,
+          "y": 238,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "StickyMiddle",
+          "x": 360,
+          "y": 238,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "StickyRight",
+          "x": 392,
+          "y": 238,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "StickyLeft",
+          "x": 548,
+          "y": 238,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "StickyMiddle",
+          "x": 580,
+          "y": 238,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "StickyRight",
+          "x": 612,
+          "y": 238,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 222,
+          "y": 213,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 249,
+          "y": 194,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 279,
+          "y": 196,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 309,
+          "y": 217,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 460,
+          "y": 249,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 486,
+          "y": 249,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 512,
+          "y": 249,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 643,
+          "y": 249,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 668,
+          "y": 249,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "Coin",
+          "x": 695,
+          "y": 249,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "SpeedShoe",
+          "x": 292,
+          "y": 246,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        },
+        {
+          "name": "SpringShoe",
+          "x": 599,
+          "y": 222,
+          "frame": 0,
+          "anchor": false,
+          "flip": false
+        }
+      ],
+      "number": 3
+    }
+  ]
+}

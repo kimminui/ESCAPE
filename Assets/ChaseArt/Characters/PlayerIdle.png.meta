@@ -1,0 +1,117 @@
+fileFormatVersion: 2
+guid: d90b6f72473d7ce983e0223736b01867
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 268490587691916810
+    second: PlayerIdle_00
+  - first:
+      213: 918618086605991765
+    second: PlayerIdle_01
+  - first:
+      213: 1084790723080233039
+    second: PlayerIdle_02
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.08928571428571429}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayerIdle_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9e74210f509781e3b1354ca436cb71d
+      internalID: 268490587691916810
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerIdle_01
+      rect: {serializedVersion: 2, x: 48, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ddd931844777fa1c7783be1acb517d6
+      internalID: 918618086605991765
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerIdle_02
+      rect: {serializedVersion: 2, x: 96, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a52bab92835467ec04847a3b22503d90
+      internalID: 1084790723080233039
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: a2794ae531352fe65a0892586f0f5d9a
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      PlayerIdle_00: 268490587691916810
+      PlayerIdle_01: 918618086605991765
+      PlayerIdle_02: 1084790723080233039
+  assetBundleName:
+  assetBundleVariant:

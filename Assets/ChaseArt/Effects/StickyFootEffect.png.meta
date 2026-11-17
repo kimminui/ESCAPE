@@ -1,0 +1,137 @@
+fileFormatVersion: 2
+guid: b4f189af11644ec1c7aeb71b13282b87
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 385226330763697666
+    second: StickyFootEffect_00
+  - first:
+      213: 850456414862133918
+    second: StickyFootEffect_01
+  - first:
+      213: 961847028521722904
+    second: StickyFootEffect_02
+  - first:
+      213: 1133695365851638662
+    second: StickyFootEffect_03
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.0625}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: StickyFootEffect_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 40, height: 32}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd13d224b91e8aa062fd3d14280dd9ce
+      internalID: 385226330763697666
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StickyFootEffect_01
+      rect: {serializedVersion: 2, x: 40, y: 0, width: 40, height: 32}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9631fac1996850eacc3650311bf1436
+      internalID: 850456414862133918
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StickyFootEffect_02
+      rect: {serializedVersion: 2, x: 80, y: 0, width: 40, height: 32}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27d6fb3c2f96ebf2b7d1d9def6a89947
+      internalID: 961847028521722904
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: StickyFootEffect_03
+      rect: {serializedVersion: 2, x: 120, y: 0, width: 40, height: 32}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f06b0575a90f0e3a539f571369b55c0f
+      internalID: 1133695365851638662
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: f481a4753a854cf0fb4f85b074c79bd0
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      StickyFootEffect_00: 385226330763697666
+      StickyFootEffect_01: 850456414862133918
+      StickyFootEffect_02: 961847028521722904
+      StickyFootEffect_03: 1133695365851638662
+  assetBundleName:
+  assetBundleVariant:

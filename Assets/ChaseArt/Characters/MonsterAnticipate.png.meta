@@ -1,0 +1,117 @@
+fileFormatVersion: 2
+guid: a2e7b9953aff1959afd2c810a150840e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 985617166064435413
+    second: MonsterAnticipate_00
+  - first:
+      213: 136005165776393763
+    second: MonsterAnticipate_01
+  - first:
+      213: 1049189383646127411
+    second: MonsterAnticipate_02
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.07291666666666667}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MonsterAnticipate_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 96, height: 96}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.07291666666666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d375497c44eb5d9d40b3e1fb5f1490eb
+      internalID: 985617166064435413
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MonsterAnticipate_01
+      rect: {serializedVersion: 2, x: 96, y: 0, width: 96, height: 96}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.07291666666666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cad99715b173a4ef4c260e088623a166
+      internalID: 136005165776393763
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MonsterAnticipate_02
+      rect: {serializedVersion: 2, x: 192, y: 0, width: 96, height: 96}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.07291666666666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00948260b33a94f7f0f9fc271d8bec31
+      internalID: 1049189383646127411
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: cf364e176658de3724677cff07ba58a4
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      MonsterAnticipate_00: 985617166064435413
+      MonsterAnticipate_01: 136005165776393763
+      MonsterAnticipate_02: 1049189383646127411
+  assetBundleName:
+  assetBundleVariant:
