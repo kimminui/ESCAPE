@@ -23,7 +23,7 @@
 | HUD | 그림, 패널, 글자를 따로 배치한다. 효과 시간 바는 TimerTrack 위에서 채움 스프라이트를 잘라 사용한다. |
 | 배경 | 각 구역의 Far → Mid → Near 순서로 합성한다. 모두 640×360px이다. |
 
-Unity 임포트는 32 PPU, Point 필터, 밉맵과 압축 해제를 적용한다. 캐릭터와 효과 시트는 왼쪽부터 `_00`, `_01` 순서다. 프레임 개수, 권장 FPS, 반복 여부, 각 피벗은 [ArtManifest.json](../../Assets/ChaseArt/ArtManifest.json)에 있다. 슬라이드의 반복은 Hold에만 적용하고, 몬스터는 Chase만 반복한다. Anticipate 다음에는 Catch를 한 번 재생한다.
+Unity 임포트는 32 PPU, Point 필터, 밉맵과 압축 해제를 적용한다. 캐릭터와 효과 시트는 왼쪽부터 `_00`, `_01` 순서다. 프레임 개수, 권장 FPS, 반복 여부, 각 피벗은 [ArtManifest.json](../../Assets/ChaseArt/ArtManifest.json)에 있다. 주인공은 슬라이드 중 Hold를 반복한다. 몬스터는 달릴 때 Chase를, 셔터 아래를 미끄러질 때 MonsterSlide를 반복한다. Anticipate 다음에는 Catch를 한 번 재생한다.
 
 ## 원본과 재생성
 

@@ -2947,8 +2947,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Escape.MovementPrototype.PrototypePursuer
   runner: {fileID: 649567659}
   caughtBanner: {fileID: 924813594}
+  lowShutter: {fileID: 47866107}
   jumpSpeed: 9.4
   jumpLookAhead: 1
+  slideLookAhead: 0.5
+  slideHeight: 0.875
   chaseSprites:
   - {fileID: 522996290931685598, guid: b412107b80d3495b451543078743762d, type: 3}
   - {fileID: 15449954041840093, guid: b412107b80d3495b451543078743762d, type: 3}
@@ -2958,6 +2961,10 @@ MonoBehaviour:
   - {fileID: 1001087915371506005, guid: b412107b80d3495b451543078743762d, type: 3}
   - {fileID: 663987780344814147, guid: b412107b80d3495b451543078743762d, type: 3}
   - {fileID: 827203369954253486, guid: b412107b80d3495b451543078743762d, type: 3}
+  slideSprites:
+  - {fileID: 277069054148075205, guid: b67ade5b71a4b1e3fd24fde46587a040, type: 3}
+  - {fileID: 643461410643236176, guid: b67ade5b71a4b1e3fd24fde46587a040, type: 3}
+  - {fileID: 16534682150222713, guid: b67ade5b71a4b1e3fd24fde46587a040, type: 3}
   catchSprites:
   - {fileID: 530772907092429892, guid: b914fbdff6c51b1b99d0186bff782644, type: 3}
   - {fileID: 423219632738344718, guid: b914fbdff6c51b1b99d0186bff782644, type: 3}
@@ -3102,9 +3109,9 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.4}
-  m_Size: {x: 1, y: 0.8}
-  m_Direction: 1
+  m_Offset: {x: 0, y: 1.2}
+  m_Size: {x: 1, y: 2.4}
+  m_Direction: 0
 --- !u!50 &2021804622
 Rigidbody2D:
   serializedVersion: 5

@@ -14,9 +14,13 @@ namespace Escape.MovementPrototype
 
         [SerializeField] private PrototypeRunner runner;
         [SerializeField] private GameObject caughtBanner;
+        [SerializeField] private Collider2D lowShutter;
         [SerializeField, Min(0f)] private float jumpSpeed = 9.4f;
         [SerializeField, Min(0f)] private float jumpLookAhead = 1f;
+        [SerializeField, Min(0f)] private float slideLookAhead = 0.5f;
+        [SerializeField, Min(0.01f)] private float slideHeight = 0.875f;
         [SerializeField] private Sprite[] chaseSprites = Array.Empty<Sprite>();
+        [SerializeField] private Sprite[] slideSprites = Array.Empty<Sprite>();
         [SerializeField] private Sprite[] catchSprites = Array.Empty<Sprite>();
 
         private readonly List<ContactPoint2D> groundContacts = new(4);
@@ -28,6 +32,9 @@ namespace Escape.MovementPrototype
         private SpriteRenderer spriteRenderer;
         private Rigidbody2D runnerBody;
         private Collider2D runnerCollider;
+        private float standingHeight;
+        private Vector2 standingReachOffset;
+        private bool isSliding;
         private float runTime;
         private float? caughtAt;
 
@@ -39,6 +46,8 @@ namespace Escape.MovementPrototype
             spriteRenderer = GetComponent<SpriteRenderer>();
             runnerBody = runner.GetComponent<Rigidbody2D>();
             runnerCollider = runner.GetComponent<Collider2D>();
+            standingHeight = bodyCollider.size.y;
+            standingReachOffset = reach.offset;
 
             // The monster's feet share the course with the runner but must not shove the runner; only the reach catches.
             Physics2D.IgnoreCollision(bodyCollider, runnerCollider);
@@ -55,6 +64,7 @@ namespace Escape.MovementPrototype
             }
 
             bool isGrounded = velocity.y <= 0.01f && HasGroundContact();
+            UpdateSlide(slideLookAhead);
 
             // Running at the runner's own speed keeps the gap fixed, so only time lost to obstacles lets the monster close in.
             // Stop with the reach under a runner who is out of reach overhead, so the catch happens when the runner comes down.
@@ -63,13 +73,39 @@ namespace Escape.MovementPrototype
             if (isGrounded && velocity.x > 0f)
             {
                 runTime += Time.fixedDeltaTime;
-                if (IsWallAhead())
+                if (!isSliding && IsWallAhead())
                 {
                     velocity.y = jumpSpeed;
                 }
             }
 
             body.linearVelocity = velocity;
+        }
+
+        private void UpdateSlide(float lookAhead)
+        {
+            bool shouldSlide = false;
+            if (lowShutter != null && lowShutter.isActiveAndEnabled)
+            {
+                // The artwork extends past the capsule at both ends. Keep the tail low until it clears the shutter.
+                Bounds monster = spriteRenderer.bounds;
+                Bounds shutter = lowShutter.bounds;
+                shouldSlide = monster.max.x + lookAhead >= shutter.min.x && monster.min.x <= shutter.max.x;
+            }
+
+            if (shouldSlide == isSliding)
+            {
+                return;
+            }
+
+            isSliding = shouldSlide;
+            float height = isSliding ? slideHeight : standingHeight;
+            bodyCollider.direction = isSliding ? CapsuleDirection2D.Horizontal : CapsuleDirection2D.Vertical;
+            bodyCollider.size = new Vector2(bodyCollider.size.x, height);
+            bodyCollider.offset = new Vector2(bodyCollider.offset.x, height * 0.5f);
+            reach.offset = isSliding
+                ? new Vector2(standingReachOffset.x, height - reach.size.y * 0.5f)
+                : standingReachOffset;
         }
 
         private bool HasGroundContact()
@@ -89,11 +125,10 @@ namespace Escape.MovementPrototype
 
         private bool IsWallAhead()
         {
-            // The low feet collider passes under the shutter, so only obstacles rising from the floor count as walls.
             bodyCollider.Cast(Vector2.right, SolidContacts, wallHits, jumpLookAhead);
             foreach (RaycastHit2D hit in wallHits)
             {
-                if (hit.collider != runnerCollider && hit.normal.x < -0.5f)
+                if (hit.collider != runnerCollider && hit.collider != lowShutter && hit.normal.x < -0.5f)
                 {
                     return true;
                 }
@@ -110,12 +145,19 @@ namespace Escape.MovementPrototype
             }
 
             caughtAt = Time.time;
+            // A catch stops forward movement. Stand for the catch only if the shutter is already clear.
+            UpdateSlide(0f);
             caughtBanner.SetActive(true);
         }
 
         private void LateUpdate()
         {
-            if (caughtAt.HasValue && catchSprites.Length > 0)
+            if (isSliding && slideSprites.Length > 0)
+            {
+                int frame = Mathf.FloorToInt(runTime * FramesPerSecond);
+                spriteRenderer.sprite = slideSprites[frame % slideSprites.Length];
+            }
+            else if (caughtAt.HasValue && catchSprites.Length > 0)
             {
                 int frame = Mathf.FloorToInt((Time.time - caughtAt.Value) * FramesPerSecond);
                 spriteRenderer.sprite = catchSprites[Mathf.Min(frame, catchSprites.Length - 1)];
