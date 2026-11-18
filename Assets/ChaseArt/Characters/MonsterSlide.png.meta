@@ -1,0 +1,117 @@
+fileFormatVersion: 2
+guid: b67ade5b71a4b1e3fd24fde46587a040
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 277069054148075205
+    second: MonsterSlide_00
+  - first:
+      213: 643461410643236176
+    second: MonsterSlide_01
+  - first:
+      213: 16534682150222713
+    second: MonsterSlide_02
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.07291666666666667}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MonsterSlide_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 96, height: 96}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.07291666666666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de8d504eccd64e27dcf306f1fed25621
+      internalID: 277069054148075205
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MonsterSlide_01
+      rect: {serializedVersion: 2, x: 96, y: 0, width: 96, height: 96}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.07291666666666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b08e62229285efeec19147e1685adf36
+      internalID: 643461410643236176
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MonsterSlide_02
+      rect: {serializedVersion: 2, x: 192, y: 0, width: 96, height: 96}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.07291666666666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccefe4c25fa622be386594913f4e0b1f
+      internalID: 16534682150222713
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: ca28e3b54dfba2ffdeb5323c64d7441e
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      MonsterSlide_00: 277069054148075205
+      MonsterSlide_01: 643461410643236176
+      MonsterSlide_02: 16534682150222713
+  assetBundleName:
+  assetBundleVariant:

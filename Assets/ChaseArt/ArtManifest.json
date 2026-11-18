@@ -182,6 +182,18 @@
       "hasTransparency": true
     },
     {
+      "name": "MonsterSlide",
+      "category": "Characters",
+      "width": 96,
+      "height": 96,
+      "frameCount": 3,
+      "pivotX": 0.5,
+      "pivotY": 0.07291666666666667,
+      "fps": 12,
+      "loop": true,
+      "hasTransparency": true
+    },
+    {
       "name": "GroundTop",
       "category": "Terrain",
       "width": 32,

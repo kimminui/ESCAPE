@@ -319,6 +319,11 @@ CATCH = [
     MonsterPose((40, 57), (59, 40), (65, 32), (-18, 11), (33, 75, 23, 85), (52, 75, 58, 85), (68, 51, 76, 55), (66, 48, 78, 50), 4),
     MonsterPose((39, 57), (56, 38), (64, 30), (-14, 14), (31, 76, 23, 85), (51, 75, 58, 85), (64, 51, 73, 55), (62, 47, 75, 50), 4),
 ]
+MONSTER_SLIDE = [
+    MonsterPose((34, 67), (55, 59), (65, 66), (-17, 0), (44, 80, 30, 83), (18, 81, 10, 85), (68, 74, 77, 76), (47, 82, 73, 79), 2),
+    MonsterPose((34, 67), (55, 60), (66, 67), (-18, -2), (45, 80, 30, 83), (18, 81, 10, 85), (68, 74, 78, 76), (48, 82, 74, 79), 2),
+    MonsterPose((34, 67), (55, 60), (65, 67), (-17, 1), (44, 81, 30, 83), (19, 81, 10, 85), (67, 74, 77, 76), (48, 82, 73, 79), 2),
+]
 MONSTER_ACTIONS = {
     "MonsterChase": (CHASE, 12, True),
     "MonsterAnticipate": (ANTICIPATE, 10, False),
@@ -486,12 +491,24 @@ def draw_monster(pose, layers):
     monster_arm(near, (pose.shoulder[0] - 5, pose.shoulder[1] + 2), pose.near_arm, False, pose.claws)
 
 
+def draw_monster_slide(pose, layers):
+    # The tighter profile keeps the hood and trailing cloak inside the 32px opening.
+    prone_layers = [Image(96, 96) for _ in layers]
+    draw_monster(pose, prone_layers)
+    foot_y = 89
+    for layer, prone in zip(layers, prone_layers):
+        for dy in range((foot_y * 2 + 2) // 3):
+            source_y = foot_y - 1 - dy * 3 // 2
+            layer.blit(prone.crop(0, source_y, prone.w, 1), 0, foot_y - 1 - dy)
+
+
 def build(out):
+    monster_layers = ["Far limbs", "Near leg", "Torn cloak", "Hood and eyes", "Near claw"]
     sets = [
         (PLAYER_ACTIONS, (48, 56), (0.5, 5 / 56), draw_player,
          ["Far limbs", "Near leg", "Jacket and backpack", "Long hair", "Head", "Near arm"]),
-        (MONSTER_ACTIONS, (96, 96), (0.5, 7 / 96), draw_monster,
-         ["Far limbs", "Near leg", "Torn cloak", "Hood and eyes", "Near claw"]),
+        (MONSTER_ACTIONS, (96, 96), (0.5, 7 / 96), draw_monster, monster_layers),
+        ({"MonsterSlide": (MONSTER_SLIDE, 12, True)}, (96, 96), (0.5, 7 / 96), draw_monster_slide, monster_layers),
     ]
     for actions, (w, h), pivot, draw, names in sets:
         for name, (poses, fps, loop) in actions.items():
