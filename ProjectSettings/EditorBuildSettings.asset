@@ -6,6 +6,15 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Intake.unity
+    guid: 601ba2e25dbb59379c6b3f67262478fd
+  - enabled: 1
+    path: Assets/Scenes/LiftShaft.unity
+    guid: 7124f07cd61e52afb06edec3dc695419
+  - enabled: 1
+    path: Assets/Scenes/Filters.unity
+    guid: d9ab61ddfdac57dda432699d3bca718c
+  - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   m_configObjects:
