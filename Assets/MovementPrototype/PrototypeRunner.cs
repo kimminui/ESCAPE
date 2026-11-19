@@ -14,6 +14,7 @@ namespace Escape.MovementPrototype
             Caught
         }
 
+        private const float ContactPointTolerance = 0.001f;
         private static readonly ContactFilter2D SolidContacts = new() { useTriggers = false };
 
         [SerializeField] private PrototypeInput input;
@@ -117,11 +118,17 @@ namespace Escape.MovementPrototype
         private bool HasGroundContact()
         {
             Bounds bounds = bodyCollider.bounds;
+            // Depending on which collider Box2D picks as the reference face, contact points can sit outside the
+            // runner's sides by both colliders' contact offsets. Allow that much so the creation order does not matter.
+            float pointSlack = 2f * Physics2D.defaultContactOffset + ContactPointTolerance;
             bodyCollider.GetContacts(SolidContacts, groundContacts);
             foreach (ContactPoint2D contact in groundContacts)
             {
                 // A contact from the last simulation step can remain after passing a ledge.
-                if (contact.normal.y > 0.5f && contact.point.x >= bounds.min.x && contact.point.x <= bounds.max.x)
+                // The runner moves much farther than the slack in one step, so such a contact still falls outside.
+                if (contact.normal.y > 0.5f &&
+                    contact.point.x >= bounds.min.x - pointSlack &&
+                    contact.point.x <= bounds.max.x + pointSlack)
                 {
                     return true;
                 }
