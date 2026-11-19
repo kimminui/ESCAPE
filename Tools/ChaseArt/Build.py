@@ -20,6 +20,11 @@ def stable_id(key):
     return hashlib.sha256((NAMESPACE + key).encode()).hexdigest()
 
 
+def asset_key(path, base=PACK.parent):
+    # Stable IDs hash this key, so always use "/" to keep Windows output equal to the stored metadata.
+    return path.relative_to(base).as_posix()
+
+
 def write_if_changed(path, data):
     if isinstance(data, str):
         data = data.encode()
@@ -38,7 +43,7 @@ def write_meta(path, content):
 
 def make_folder(path):
     path.mkdir(parents=True, exist_ok=True)
-    key = str(path.relative_to(PACK.parent))
+    key = asset_key(path)
     write_meta(path, base_meta(key) + "folderAsset: yes\nDefaultImporter:\n  externalObjects: {}\n")
 
 
@@ -133,7 +138,7 @@ class Pack:
         folder = PACK / category
         make_folder(folder)
         path = folder / (name + ".png")
-        key = str(path.relative_to(PACK.parent))
+        key = asset_key(path)
         if name in self.images or not re.fullmatch(r"[A-Z][A-Za-z0-9]+", name):
             raise ValueError(f"Duplicate or invalid sprite name: {name}")
         fw, fh = frame or (image.w, image.h)
@@ -172,7 +177,7 @@ class Pack:
         folder = PACK / "Audio"
         make_folder(folder)
         path = folder / (name + ".wav")
-        key = str(path.relative_to(PACK.parent))
+        key = asset_key(path)
         write_if_changed(path, data)
         write_meta(path, base_meta(key) + """AudioImporter:
   externalObjects: {}
