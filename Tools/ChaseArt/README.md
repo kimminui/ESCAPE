@@ -30,5 +30,6 @@ Unity 임포트는 32 PPU, Point 필터, 밉맵과 압축 해제를 적용한다
 - `Layers/`의 OpenRaster 파일은 Krita나 GIMP에서 레이어별로 열 수 있다. 캐릭터는 동작별, 배경은 구역별, 공용 지형은 시트 한 장에 정리했다. 픽업과 HUD의 주요 외형도 원본을 포함한다.
 - Python 3 표준 라이브러리만으로 추격 아트를 수정하고 재생성할 수 있다. PNG와 레이어 원본에 같은 수정이 반영되려면 `Characters.py`, `Terrain.py`, `Interface.py`에서 편집한다. `Audio.py`에는 오리지널 합성음 9개와 추격곡의 원본이 있다.
 - 저장소 루트에서 `python3 -B Tools/ChaseArt/Build.py --preview-dir /tmp/escape-art-preview`를 실행하면 PNG/WAV, 고정 GUID의 Unity 메타데이터, 원본과 20:9 캡처를 갱신한다. Unity 참조가 있는 파일의 이름·경로를 바꿀 때는 기존 `.meta`와 GUID를 보존한다.
+- 고정 ID는 운영체제와 관계없이 `/` 경로로 계산한다. 재생성 전후에 `python3 -B -m unittest discover -s Tools/ChaseArt -p "test_*.py"`로 저장된 GUID·프레임 ID와 재생성 결과가 그대로인지 확인한다. Windows에서는 `python3` 대신 `python`을 쓴다.
 
 아트와 소리는 이 저장소를 위해 제작했다. 이슈의 [Demon Woods](https://aethrall.itch.io/demon-woods-parallax-background)는 어두운 배경의 분리 레이어를 비교하는 참고 자료다.
