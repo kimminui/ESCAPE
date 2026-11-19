@@ -72,4 +72,4 @@ Project 창에서 씬을 더블클릭해 연 뒤 상단의 **Play** 버튼(▶)�
 
 ## 6. 자동 테스트
 
-**Window → General → Test Runner**의 **PlayMode** 탭에서 `Escape.MovementPrototype.Tests`를 실행한다. 슬라이드 입력 처리 테스트가 들어 있다.
+**Window → General → Test Runner**의 **PlayMode** 탭에서 `Escape.MovementPrototype.Tests`를 실행한다. 슬라이드 입력 처리(`SlideInputTests`)와 카메라 세로 추적(`CameraFollowTests`) 테스트가 들어 있다.
