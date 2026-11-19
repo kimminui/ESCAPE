@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.UI;
 
 namespace Escape.MovementPrototype
 {
@@ -7,9 +8,11 @@ namespace Escape.MovementPrototype
     public sealed class PrototypeInput : MonoBehaviour
     {
         [SerializeField] private InputActionAsset actions = null;
+        [SerializeField] private InputSystemUIInputModule uiInput;
 
         private InputActionAsset runtimeActions;
         private InputActionMap playerActions;
+        private InputActionReference pointerPosition;
         private InputAction jump;
         private InputAction crouch;
         private int queuedJumpPresses;
@@ -32,6 +35,22 @@ namespace Escape.MovementPrototype
             crouch = playerActions.FindAction("Crouch", throwIfNotFound: true);
         }
 
+        private void Start()
+        {
+            if (uiInput == null || uiInput.point?.action == null)
+            {
+                return;
+            }
+
+            // 새 UI 모듈이 정지해 있는 포인터의 현재 위치도 초기 입력으로 받게 한다.
+            InputAction point = runtimeActions.FindAction(uiInput.point.action.id);
+            if (point != null)
+            {
+                pointerPosition = InputActionReference.Create(point);
+                uiInput.point = pointerPosition;
+            }
+        }
+
         private void OnEnable()
         {
             jump.performed += OnJumpPerformed;
@@ -51,6 +70,7 @@ namespace Escape.MovementPrototype
 
         private void OnDestroy()
         {
+            Destroy(pointerPosition);
             Destroy(runtimeActions);
         }
 
