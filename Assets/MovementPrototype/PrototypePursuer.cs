@@ -25,6 +25,7 @@ namespace Escape.MovementPrototype
 
         private readonly List<ContactPoint2D> groundContacts = new(4);
         private readonly List<RaycastHit2D> wallHits = new(4);
+        private readonly Queue<Collider2D> upcomingShutters = new();
 
         private Rigidbody2D body;
         private CapsuleCollider2D bodyCollider;
@@ -82,13 +83,27 @@ namespace Escape.MovementPrototype
             body.linearVelocity = velocity;
         }
 
+        /// <summary>코스를 구성할 때 셔터를 등록하면 몬스터가 달리는 순서대로 슬라이드한다.</summary>
+        /// <param name="courseShutter">앞선 셔터보다 오른쪽에 배치한 셔터의 하단 충돌체.</param>
+        internal void AddCourseShutter(Collider2D courseShutter)
+        {
+            upcomingShutters.Enqueue(courseShutter);
+        }
+
         private void UpdateSlide(float lookAhead)
         {
+            // The course moves in one direction; once the tail clears a gate it cannot encounter it again.
+            Bounds monster = spriteRenderer.bounds;
+            while (upcomingShutters.Count > 0 &&
+                   (lowShutter == null || !lowShutter.isActiveAndEnabled || monster.min.x > lowShutter.bounds.max.x))
+            {
+                lowShutter = upcomingShutters.Dequeue();
+            }
+
             bool shouldSlide = false;
             if (lowShutter != null && lowShutter.isActiveAndEnabled)
             {
                 // The artwork extends past the capsule at both ends. Keep the tail low until it clears the shutter.
-                Bounds monster = spriteRenderer.bounds;
                 Bounds shutter = lowShutter.bounds;
                 shouldSlide = monster.max.x + lookAhead >= shutter.min.x && monster.min.x <= shutter.max.x;
             }
