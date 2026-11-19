@@ -67,7 +67,9 @@ namespace Escape.MovementPrototype
                 jumpsUsed = 0;
             }
 
-            UpdateSlide(!HasEnded && input.SlideHeld);
+            // 주행이 끝난 뒤의 누름이 남지 않도록 결과와 관계없이 매번 꺼낸다.
+            bool slidePressed = input.ConsumeSlidePress();
+            UpdateSlide(!HasEnded && (input.SlideHeld || slidePressed));
             bool jumpRequested = input.ConsumeJump();
             if (!HasEnded && jumpRequested && !isSliding && (isGrounded || jumpsUsed == 1))
             {

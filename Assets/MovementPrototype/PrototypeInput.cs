@@ -15,6 +15,8 @@ namespace Escape.MovementPrototype
         private int queuedJumpPresses;
         private bool crouchHeld;
         private bool slideButtonHeld;
+        // 누름과 해제가 두 물리 업데이트 사이에 모두 처리돼도 슬라이드를 한 번 반영하도록 누른 사실을 보관한다.
+        private bool slidePressPending;
         private bool focused = true;
         private bool paused;
 
@@ -67,6 +69,18 @@ namespace Escape.MovementPrototype
             return true;
         }
 
+        /// <summary>
+        /// 마지막 호출 이후 입력이 활성화된 상태에서 키 또는 화면 버튼으로 슬라이드를 새로 눌렀는지 꺼내고 대기 상태를 지운다.
+        /// 물리 업데이트마다 한 번 호출해 짧은 누름을 <see cref="SlideHeld"/>와 함께 판정한다.
+        /// </summary>
+        /// <returns>입력이 활성 상태이고 대기 중인 슬라이드 누름이 있었으면 <c>true</c>.</returns>
+        public bool ConsumeSlidePress()
+        {
+            bool pressed = slidePressPending && CanReadInput;
+            slidePressPending = false;
+            return pressed;
+        }
+
         /// <summary>입력이 활성화된 동안 점프 버튼을 새로 눌렀을 때 입력 한 건을 저장한다.</summary>
         internal void QueueJump()
         {
@@ -80,7 +94,14 @@ namespace Escape.MovementPrototype
         /// <param name="held">화면 버튼을 누른 포인터가 하나 이상 남아 있으면 <c>true</c>.</param>
         internal void SetSlideButtonHeld(bool held)
         {
+            bool wasHeld = slideButtonHeld;
             slideButtonHeld = held && CanReadInput;
+
+            // 다른 손가락이 더해져도 이미 누른 상태이면 새 누름으로 보관하지 않는다.
+            if (slideButtonHeld && !wasHeld)
+            {
+                slidePressPending = true;
+            }
         }
 
         private void OnJumpPerformed(InputAction.CallbackContext context)
@@ -91,6 +112,10 @@ namespace Escape.MovementPrototype
         private void OnCrouchPerformed(InputAction.CallbackContext context)
         {
             crouchHeld = CanReadInput;
+            if (crouchHeld)
+            {
+                slidePressPending = true;
+            }
         }
 
         private void OnCrouchCanceled(InputAction.CallbackContext context)
@@ -121,6 +146,7 @@ namespace Escape.MovementPrototype
             queuedJumpPresses = 0;
             crouchHeld = false;
             slideButtonHeld = false;
+            slidePressPending = false;
         }
     }
 }
