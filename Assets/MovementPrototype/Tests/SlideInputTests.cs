@@ -6,7 +6,7 @@ using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
-using UnityEngine.InputSystem.Controls;
+using UnityEngine.InputSystem.LowLevel;
 using UnityEngine.TestTools;
 using UnityEngine.UI;
 using Object = UnityEngine.Object;
@@ -32,6 +32,7 @@ namespace Escape.MovementPrototype.Tests
 
         private readonly List<GameObject> spawnedObjects = new();
         private Keyboard keyboard;
+        private KeyboardState keyboardState;
         private Component input;
         private Component runner;
         private Rigidbody2D body;
@@ -41,6 +42,7 @@ namespace Escape.MovementPrototype.Tests
         {
             base.Setup();
             keyboard = InputSystem.AddDevice<Keyboard>();
+            keyboardState = default;
 
             CreateSolidBox("Ground", new Vector2(0f, -0.5f), new Vector2(20f, 1f));
 
@@ -86,7 +88,7 @@ namespace Escape.MovementPrototype.Tests
         {
             yield return SettleOnGround();
 
-            Tap(keyboard.cKey);
+            Tap(Key.C);
             InputAction crouch = (InputAction)GetField(InputType, "crouch").GetValue(input);
             Assert.IsTrue(crouch.WasPressedThisFrame() && crouch.WasReleasedThisFrame(),
                 "물리 업데이트 전에 같은 입력 업데이트에서 누름과 해제가 모두 처리돼야 한다.");
@@ -103,14 +105,14 @@ namespace Escape.MovementPrototype.Tests
         {
             yield return SettleOnGround();
 
-            Hold(keyboard.cKey);
+            Hold(Key.C);
             for (int i = 0; i < 10; i++)
             {
                 yield return new WaitForFixedUpdate();
                 AssertHeight(SlideHeight, "키를 누르는 동안 낮은 높이가 유지돼야 한다.");
             }
 
-            Lift(keyboard.cKey);
+            Lift(Key.C);
             yield return new WaitForFixedUpdate();
             AssertHeight(StandingHeight, "키를 떼면 평지에서 일어서야 한다.");
         }
@@ -120,7 +122,7 @@ namespace Escape.MovementPrototype.Tests
         {
             yield return SettleOnGround();
 
-            Hold(keyboard.cKey);
+            Hold(Key.C);
             yield return new WaitForFixedUpdate();
 
             for (int i = 0; i < 5; i++)
@@ -129,7 +131,7 @@ namespace Escape.MovementPrototype.Tests
                 yield return new WaitForFixedUpdate();
             }
 
-            Lift(keyboard.cKey);
+            Lift(Key.C);
             yield return new WaitForFixedUpdate();
             Assert.IsFalse(ConsumeSlidePress(), "해제가 슬라이드 누름을 만들면 안 된다.");
         }
@@ -180,13 +182,13 @@ namespace Escape.MovementPrototype.Tests
         {
             yield return SettleOnGround();
 
-            Hold(keyboard.cKey);
+            Hold(Key.C);
             yield return new WaitForFixedUpdate();
             AssertHeight(SlideHeight, "슬라이드가 시작돼야 한다.");
 
             // 슬라이드 높이보다 높고 기본 높이보다 낮은 셔터를 머리 위에 둔다.
             GameObject shutter = CreateSolidBox("Shutter", new Vector2(0f, 1.05f), new Vector2(4f, 0.3f));
-            Lift(keyboard.cKey);
+            Lift(Key.C);
 
             for (int i = 0; i < 5; i++)
             {
@@ -204,7 +206,7 @@ namespace Escape.MovementPrototype.Tests
         {
             yield return SettleOnGround();
 
-            Tap(keyboard.cKey);
+            Tap(Key.C);
             Invoke(input, "OnApplicationFocus", false);
             Invoke(input, "OnApplicationFocus", true);
 
@@ -216,7 +218,7 @@ namespace Escape.MovementPrototype.Tests
         {
             yield return SettleOnGround();
 
-            Tap(keyboard.cKey);
+            Tap(Key.C);
             Invoke(input, "OnApplicationPause", true);
             Invoke(input, "OnApplicationPause", false);
 
@@ -228,7 +230,7 @@ namespace Escape.MovementPrototype.Tests
         {
             yield return SettleOnGround();
 
-            Tap(keyboard.cKey);
+            Tap(Key.C);
             input.gameObject.SetActive(false);
             input.gameObject.SetActive(true);
 
@@ -241,7 +243,7 @@ namespace Escape.MovementPrototype.Tests
             yield return SettleOnGround();
             Assert.IsTrue((bool)Invoke(runner, "TryFinish"), "주행을 완주 상태로 끝내야 한다.");
 
-            Tap(keyboard.cKey);
+            Tap(Key.C);
 
             yield return AssertStandsFor(3, "주행이 끝난 뒤의 짧은 입력으로 슬라이드하면 안 된다.");
             Assert.IsFalse(ConsumeSlidePress(), "주행이 끝난 뒤의 짧은 입력이 대기 상태로 남으면 안 된다.");
@@ -252,18 +254,18 @@ namespace Escape.MovementPrototype.Tests
         {
             yield return SettleOnGround();
 
-            Tap(keyboard.spaceKey);
+            Tap(Key.Space);
             yield return new WaitForFixedUpdate();
             Assert.Greater(body.linearVelocityY, JumpSpeed * 0.8f, "지면에서 점프해야 한다.");
 
             yield return WaitFixedUpdates(5);
-            Tap(keyboard.spaceKey);
+            Tap(Key.Space);
             yield return new WaitForFixedUpdate();
             Assert.Greater(body.linearVelocityY, JumpSpeed * 0.8f, "공중에서 2단 점프해야 한다.");
 
             yield return WaitFixedUpdates(5);
             float velocityBeforeThirdJump = body.linearVelocityY;
-            Tap(keyboard.spaceKey);
+            Tap(Key.Space);
             yield return new WaitForFixedUpdate();
             Assert.Less(body.linearVelocityY, velocityBeforeThirdJump, "세 번째 점프는 실행되면 안 된다.");
             AssertHeight(StandingHeight, "점프만 눌렀을 때 슬라이드하면 안 된다.");
@@ -274,18 +276,18 @@ namespace Escape.MovementPrototype.Tests
         {
             yield return SettleOnGround();
 
-            Hold(keyboard.cKey);
+            Hold(Key.C);
             yield return new WaitForFixedUpdate();
 
-            Tap(keyboard.spaceKey);
+            Tap(Key.Space);
             yield return new WaitForFixedUpdate();
             Assert.LessOrEqual(body.linearVelocityY, 0.01f, "슬라이드 중에는 기존처럼 점프하지 않아야 한다.");
 
-            Lift(keyboard.cKey);
+            Lift(Key.C);
             yield return new WaitForFixedUpdate();
             AssertHeight(StandingHeight, "키를 떼면 일어서야 한다.");
 
-            Tap(keyboard.spaceKey);
+            Tap(Key.Space);
             yield return new WaitForFixedUpdate();
             Assert.Greater(body.linearVelocityY, JumpSpeed * 0.8f, "일어선 뒤에는 점프해야 한다.");
         }
@@ -328,29 +330,30 @@ namespace Escape.MovementPrototype.Tests
         }
 
         /// <summary>누름과 해제를 같은 입력 업데이트에서 처리해 두 물리 업데이트 사이에 끝나는 짧은 입력을 만든다.</summary>
-        private void Tap(ButtonControl button)
+        private void Tap(Key key)
         {
-            Press(button);
-            Release(button);
-            ProcessQueuedInput();
-        }
-
-        private void Hold(ButtonControl button)
-        {
-            Press(button);
-            ProcessQueuedInput();
-        }
-
-        private void Lift(ButtonControl button)
-        {
-            Release(button);
-            ProcessQueuedInput();
-        }
-
-        private static void ProcessQueuedInput()
-        {
-            // [UnityTest]에서 픽스처는 이벤트를 큐에만 넣으므로, 다음 물리 업데이트 전에 처리되도록 직접 갱신한다.
+            QueueKey(key, true);
+            QueueKey(key, false);
             InputSystem.Update();
+        }
+
+        private void Hold(Key key)
+        {
+            QueueKey(key, true);
+            InputSystem.Update();
+        }
+
+        private void Lift(Key key)
+        {
+            QueueKey(key, false);
+            InputSystem.Update();
+        }
+
+        private void QueueKey(Key key, bool pressed)
+        {
+            // 다른 키의 홀드 상태를 보존하며 현재 장치 버퍼에 의존하지 않는 키보드 이벤트를 만든다.
+            keyboardState.Set(key, pressed);
+            InputSystem.QueueStateEvent(keyboard, keyboardState);
         }
 
         private void AssertHeight(float expected, string message)
