@@ -133,15 +133,17 @@ namespace Escape.MovementPrototype.Tests
             PhysicsMaterial2D surface = UnityEditor.AssetDatabase.LoadAssetAtPath<PhysicsMaterial2D>(
                 "Assets/MovementPrototype/RunnerSurface.physicsMaterial2D");
             Assert.IsNotNull(surface);
-            CreateSolidBox("Floor", new Vector2(8f, -0.5f), new Vector2(40f, 1f)).sharedMaterial = surface;
-            CreateRunner(Vector2.up * 0.01f, RunSpeed);
+            // 전체 Play Mode 테스트에서 열려 있는 프로토타입의 충돌체를 피한다.
+            const float courseStart = -100f;
+            CreateSolidBox("Floor", new Vector2(courseStart + 8f, -0.5f), new Vector2(40f, 1f)).sharedMaterial = surface;
+            CreateRunner(new Vector2(courseStart, 0.01f), RunSpeed);
             bodyCollider.sharedMaterial = surface;
             RunnerType.GetMethod("AddIntakeSwamp", InstanceMembers).Invoke(runner, new object[]
             {
-                new Bounds(new Vector2(14f, -0.5f), new Vector2(24f, 1f))
+                new Bounds(new Vector2(courseStart + 14f, -0.5f), new Vector2(24f, 1f))
             });
-            BoxCollider2D firstShoe = PlaceSpeedShoe(1f);
-            BoxCollider2D secondShoe = PlaceSpeedShoe(4f);
+            BoxCollider2D firstShoe = PlaceSpeedShoe(courseStart + 1f);
+            BoxCollider2D secondShoe = PlaceSpeedShoe(courseStart + 4f);
 
             yield return WaitFor(() => !firstShoe.enabled, "마른 길에서 첫 신발을 한 번 획득한다.");
             yield return new WaitForFixedUpdate();
