@@ -28,16 +28,16 @@ git clone https://github.com/kimminui/ESCAPE.git
 
 ## 3. 게임 실행
 
-Project 창에서 씬을 더블클릭해 연 뒤 상단의 **Play** 버튼(▶)을 누른다. Play를 누르면 러너가 바로 오른쪽으로 달리기 시작하고, 뒤에서 몬스터가 쫓아온다.
+Project 창에서 씬을 더블클릭해 연 뒤 상단의 **Play** 버튼(▶)을 누른다. Intake에서는 약 13초 동안 야영지 오프닝이 재생된 뒤 주인공의 첫발부터 조작할 수 있다. 다른 씬에서는 Play를 누르면 러너가 바로 오른쪽으로 달리기 시작한다. 어느 씬이든 뒤에서 몬스터가 쫓아온다.
 
 | 씬 | 용도 |
 | --- | --- |
-| `Assets/Scenes/Intake.unity` | **실제 게임의 첫 스테이지.** 약 7분 코스다. 클리어하면 `NEXT STAGE [ENTER]`로 다음 스테이지로 간다. |
+| `Assets/Scenes/Intake.unity` | **실제 게임의 첫 스테이지.** 숲 야영지에서 도시 골목 철문까지 이어지는 약 2분 추격 코스다. 늪을 밟으면 느려지고 속도 신발을 얻으면 잠시 빨라진다. 철문을 지나면 친구와 재회하고 `PLAY AGAIN [ENTER]`로 오프닝부터 다시 한다. |
 | `Assets/Scenes/LiftShaft.unity` | 두 번째 스테이지. 계단형 발판이 많다. |
 | `Assets/Scenes/Filters.unity` | 세 번째 스테이지. 낮은 셔터가 많다. 클리어하면 `BACK TO INTAKE [ENTER]`로 첫 스테이지로 돌아간다. |
 | `Assets/Scenes/MovementPrototype.unity` | **짧은 조작 검증용.** 상자 → 계단 → 낮은 셔터 → 출구로 끝나는 짧은 코스다. 다음 스테이지·재시작 버튼이 없으므로 다시 하려면 Play를 껐다 켠다. |
 
-몬스터에게 잡히면 `CAUGHT`가 표시된다. 스테이지 씬에서는 `TRY AGAIN [ENTER]`(Enter 키 또는 클릭)로 같은 스테이지를 다시 시작한다. 빌드에 포함된 씬 순서는 **File → Build Profiles**(Scene List)에서 확인할 수 있다.
+몬스터에게 잡히면 `CAUGHT`가 표시된다. 스테이지 씬에서는 `TRY AGAIN [ENTER]`(Enter 키 또는 클릭)로 다시 시작한다. Intake는 오프닝을 다시 보여 주지 않는다. 도시 입구 신호등(체크포인트)을 지나기 전이면 첫 추격 지점에서, 지난 뒤면 도시 입구에서 다시 달린다. 다른 스테이지는 처음부터 다시 시작한다. 빌드에 포함된 씬 순서는 **File → Build Profiles**(Scene List)에서 확인할 수 있다.
 
 ## 4. 조작
 
@@ -72,4 +72,4 @@ Project 창에서 씬을 더블클릭해 연 뒤 상단의 **Play** 버튼(▶)�
 
 ## 6. 자동 테스트
 
-**Window → General → Test Runner**의 **PlayMode** 탭에서 `Escape.MovementPrototype.Tests`를 실행한다. 슬라이드 입력 처리(`SlideInputTests`)와 카메라 세로 추적(`CameraFollowTests`) 테스트가 들어 있다.
+**Window → General → Test Runner**의 **PlayMode** 탭에서 `Escape.MovementPrototype.Tests`를 실행한다. 슬라이드 입력 처리(`SlideInputTests`)와 카메라 세로 추적(`CameraFollowTests`) 테스트가 들어 있다. `ForestChaseTests`는 Intake에서 오프닝 인계, 늪·속도 신발 규칙, 재시도 위치, 돌진 예고, 철문 결과를 확인하고, 자동 주행으로 위·아래 경로와 가속 상태 완주를 확인한다.
