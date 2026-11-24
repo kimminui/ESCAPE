@@ -209,6 +209,7 @@ class Pack:
 def main():
     import Audio
     import Characters
+    import Forest
     import Interface
     import Terrain
     from Preview import export_preview, write_layout
@@ -217,7 +218,7 @@ def main():
     parser.add_argument("--preview-dir", type=Path, help="Also export three 2400×1080 stage previews.")
     args = parser.parse_args()
     output = Pack()
-    for module in (Characters, Terrain, Interface, Audio):
+    for module in (Characters, Terrain, Interface, Audio, Forest):
         module.build(output)
     output.manifest()
     layout = PACK / "PreviewLayout.json"

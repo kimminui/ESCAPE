@@ -1,0 +1,97 @@
+fileFormatVersion: 2
+guid: 5f76a5262855aa2bfad604d37fcfe2f5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 386249773862710908
+    second: PlayerStartle_00
+  - first:
+      213: 319725709569349520
+    second: PlayerStartle_01
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.08928571428571429}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayerStartle_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f74eb8736325f4685f0b53d4617c09b
+      internalID: 386249773862710908
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerStartle_01
+      rect: {serializedVersion: 2, x: 48, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a199bf900984c77349fdba9903066549
+      internalID: 319725709569349520
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: e957578f48e647c3b098ddfe3f9f41ee
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      PlayerStartle_00: 386249773862710908
+      PlayerStartle_01: 319725709569349520
+  assetBundleName:
+  assetBundleVariant:

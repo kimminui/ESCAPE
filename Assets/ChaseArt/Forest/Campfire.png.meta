@@ -1,0 +1,137 @@
+fileFormatVersion: 2
+guid: 3ae05e020de24437964703dadd77eeb8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1125328009496821567
+    second: Campfire_00
+  - first:
+      213: 874486130937273640
+    second: Campfire_01
+  - first:
+      213: 271089045914598275
+    second: Campfire_02
+  - first:
+      213: 1062551326790848757
+    second: Campfire_03
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.16666666666666666}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Campfire_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 48, height: 48}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666666666666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d724fdba07001d74ae4ac618189e9b4a
+      internalID: 1125328009496821567
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campfire_01
+      rect: {serializedVersion: 2, x: 48, y: 0, width: 48, height: 48}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666666666666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e779826cd40a89bca29f92ca8c1a38cc
+      internalID: 874486130937273640
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campfire_02
+      rect: {serializedVersion: 2, x: 96, y: 0, width: 48, height: 48}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666666666666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dd74c6514235b14387118d90838638a
+      internalID: 271089045914598275
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Campfire_03
+      rect: {serializedVersion: 2, x: 144, y: 0, width: 48, height: 48}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666666666666666}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1bbc07ec4594684f73755bd088bf470
+      internalID: 1062551326790848757
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: c8cb9f3728bcb5550356dadbd04e0a17
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Campfire_00: 1125328009496821567
+      Campfire_01: 874486130937273640
+      Campfire_02: 271089045914598275
+      Campfire_03: 1062551326790848757
+  assetBundleName:
+  assetBundleVariant:

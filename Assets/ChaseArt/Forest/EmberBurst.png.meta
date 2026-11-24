@@ -1,0 +1,177 @@
+fileFormatVersion: 2
+guid: 7f773fbc6864d8b8bae420e8a99eff8c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 732768834678000228
+    second: EmberBurst_00
+  - first:
+      213: 1107982290804525907
+    second: EmberBurst_01
+  - first:
+      213: 304463132145901661
+    second: EmberBurst_02
+  - first:
+      213: 1054335855929213114
+    second: EmberBurst_03
+  - first:
+      213: 841643262787914499
+    second: EmberBurst_04
+  - first:
+      213: 948426977785243891
+    second: EmberBurst_05
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.15625}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EmberBurst_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 64, height: 64}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e040d9ddf8207f6ee337210c85d77e6
+      internalID: 732768834678000228
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EmberBurst_01
+      rect: {serializedVersion: 2, x: 64, y: 0, width: 64, height: 64}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 033c461d99f2ad5076c7e226d0afcb81
+      internalID: 1107982290804525907
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EmberBurst_02
+      rect: {serializedVersion: 2, x: 128, y: 0, width: 64, height: 64}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 483299c996fdf1a8dac2293b23ad2f91
+      internalID: 304463132145901661
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EmberBurst_03
+      rect: {serializedVersion: 2, x: 192, y: 0, width: 64, height: 64}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79c80b4436c446e0add1b33ea5d46506
+      internalID: 1054335855929213114
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EmberBurst_04
+      rect: {serializedVersion: 2, x: 256, y: 0, width: 64, height: 64}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bf04be6c731513682bd8ce8af5f38eb
+      internalID: 841643262787914499
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EmberBurst_05
+      rect: {serializedVersion: 2, x: 320, y: 0, width: 64, height: 64}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.15625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5eeb22c8a5ac39831dd1a16b15aca6b6
+      internalID: 948426977785243891
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: f3a1548731bd9912ee98f5989929157f
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      EmberBurst_00: 732768834678000228
+      EmberBurst_01: 1107982290804525907
+      EmberBurst_02: 304463132145901661
+      EmberBurst_03: 1054335855929213114
+      EmberBurst_04: 841643262787914499
+      EmberBurst_05: 948426977785243891
+  assetBundleName:
+  assetBundleVariant:
