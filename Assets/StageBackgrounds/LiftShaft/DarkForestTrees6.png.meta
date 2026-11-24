@@ -1,0 +1,1066 @@
+fileFormatVersion: 2
+guid: a369cec09ed2e784a94115d4fdf3ccb1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8389347362408430322
+    second: DarkForestTrees6_0
+  - first:
+      213: -590897541891874906
+    second: DarkForestTrees6_1
+  - first:
+      213: 1423495142973241830
+    second: DarkForestTrees6_2
+  - first:
+      213: 6004631085391066048
+    second: DarkForestTrees6_3
+  - first:
+      213: -4985715254922455313
+    second: DarkForestTrees6_4
+  - first:
+      213: 1436122582277761350
+    second: DarkForestTrees6_5
+  - first:
+      213: -9042151483848407417
+    second: DarkForestTrees6_6
+  - first:
+      213: -5384389623780377331
+    second: DarkForestTrees6_7
+  - first:
+      213: 6863519690420115320
+    second: DarkForestTrees6_8
+  - first:
+      213: 8154426329808193138
+    second: DarkForestTrees6_9
+  - first:
+      213: -7247665951066501251
+    second: DarkForestTrees6_10
+  - first:
+      213: -3459972741073763637
+    second: DarkForestTrees6_11
+  - first:
+      213: -7751956484602815179
+    second: DarkForestTrees6_12
+  - first:
+      213: 2590006217943357492
+    second: DarkForestTrees6_13
+  - first:
+      213: 629739246914521288
+    second: DarkForestTrees6_14
+  - first:
+      213: -3361384831006633237
+    second: DarkForestTrees6_15
+  - first:
+      213: -1733045275192070894
+    second: DarkForestTrees6_16
+  - first:
+      213: -1589946724058882525
+    second: DarkForestTrees6_17
+  - first:
+      213: 1079772833621876616
+    second: DarkForestTrees6_18
+  - first:
+      213: 2628418278719299017
+    second: DarkForestTrees6_19
+  - first:
+      213: -5576113138639571469
+    second: DarkForestTrees6_20
+  - first:
+      213: -2636061148026349988
+    second: DarkForestTrees6_21
+  - first:
+      213: 9199459658023269627
+    second: DarkForestTrees6_22
+  - first:
+      213: -1421494184300777263
+    second: DarkForestTrees6_23
+  - first:
+      213: -5818651372531370369
+    second: DarkForestTrees6_24
+  - first:
+      213: -60428852816284087
+    second: DarkForestTrees6_25
+  - first:
+      213: -7874394248401869335
+    second: DarkForestTrees6_26
+  - first:
+      213: 8295735608241541084
+    second: DarkForestTrees6_27
+  - first:
+      213: -7546054849180370106
+    second: DarkForestTrees6_28
+  - first:
+      213: -2097489808205808344
+    second: DarkForestTrees6_29
+  - first:
+      213: -6260009856159980840
+    second: DarkForestTrees6_30
+  - first:
+      213: -7463455907306979693
+    second: DarkForestTrees6_31
+  - first:
+      213: -5108742844663874860
+    second: DarkForestTrees6_32
+  - first:
+      213: -979658789190437737
+    second: DarkForestTrees6_33
+  - first:
+      213: -4538612334292669490
+    second: DarkForestTrees6_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 177.77779
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DarkForestTrees6_0
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 0
+        width: 40
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e050946c50d039b80800000000000000
+      internalID: -8389347362408430322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_1
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 55
+        width: 98
+        height: 2105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af12ecf0d5bcc7f0800000000000000
+      internalID: -590897541891874906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_2
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 125
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9f9606a4541c310800000000000000
+      internalID: 1423495142973241830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_3
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 43
+        width: 101
+        height: 2117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3b004882cb45350800000000000000
+      internalID: 6004631085391066048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_4
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 0
+        width: 107
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6d91f146e2fcab0800000000000000
+      internalID: -4985715254922455313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_5
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 266
+        width: 155
+        height: 1894
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649259231e12ee310800000000000000
+      internalID: 1436122582277761350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_6
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 0
+        width: 41
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786c1fff123d38280800000000000000
+      internalID: -9042151483848407417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_7
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 55
+        width: 97
+        height: 2105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d75463a2ec645b0800000000000000
+      internalID: -5384389623780377331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_8
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 0
+        width: 125
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877d3604bce104f50800000000000000
+      internalID: 6863519690420115320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_9
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 42
+        width: 102
+        height: 2118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2764f4ffa875a2170800000000000000
+      internalID: 8154426329808193138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_10
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 0
+        width: 106
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7fccff973e1b6b90800000000000000
+      internalID: -7247665951066501251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_11
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 266
+        width: 156
+        height: 1894
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc283cbaf15bbffc0800000000000000
+      internalID: -3459972741073763637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_12
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 0
+        width: 40
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d96fc16a48b6490800000000000000
+      internalID: -7751956484602815179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_13
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 55
+        width: 98
+        height: 2105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438119aceec81f320800000000000000
+      internalID: 2590006217943357492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_14
+      rect:
+        serializedVersion: 2
+        x: 1571
+        y: 0
+        width: 126
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8467132884db800800000000000000
+      internalID: 629739246914521288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_15
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 42
+        width: 102
+        height: 2118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2967a3e46f951d0800000000000000
+      internalID: -3361384831006633237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_16
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 0
+        width: 107
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21de188118cf2f7e0800000000000000
+      internalID: -1733045275192070894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_17
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 0
+        width: 155
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e9cacd0ef5fe9e0800000000000000
+      internalID: -1589946724058882525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_18
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 55
+        width: 98
+        height: 2105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f162adbaf1cfe00800000000000000
+      internalID: 1079772833621876616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_19
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 0
+        width: 125
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd1530af740a7420800000000000000
+      internalID: 2628418278719299017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_20
+      rect:
+        serializedVersion: 2
+        x: 2205
+        y: 43
+        width: 101
+        height: 2117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5fff7d4aaad92b0800000000000000
+      internalID: -5576113138639571469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_21
+      rect:
+        serializedVersion: 2
+        x: 2293
+        y: 0
+        width: 107
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c565ea13a54da6bd0800000000000000
+      internalID: -2636061148026349988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_22
+      rect:
+        serializedVersion: 2
+        x: 2382
+        y: 266
+        width: 155
+        height: 1894
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4730271db0baf70800000000000000
+      internalID: 9199459658023269627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_23
+      rect:
+        serializedVersion: 2
+        x: 2558
+        y: 0
+        width: 41
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0f77e1296d54ce0800000000000000
+      internalID: -1421494184300777263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_24
+      rect:
+        serializedVersion: 2
+        x: 2631
+        y: 55
+        width: 97
+        height: 2105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76bd6cb76fff3fa0800000000000000
+      internalID: -5818651372531370369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_25
+      rect:
+        serializedVersion: 2
+        x: 2754
+        y: 0
+        width: 125
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94673bd4740592ff0800000000000000
+      internalID: -60428852816284087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_26
+      rect:
+        serializedVersion: 2
+        x: 2858
+        y: 42
+        width: 102
+        height: 2118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5a0a2c62888b290800000000000000
+      internalID: -7874394248401869335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_27
+      rect:
+        serializedVersion: 2
+        x: 2947
+        y: 0
+        width: 106
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdfcbcf359f502370800000000000000
+      internalID: 8295735608241541084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_28
+      rect:
+        serializedVersion: 2
+        x: 3035
+        y: 266
+        width: 156
+        height: 1894
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b7dfa6817074790800000000000000
+      internalID: -7546054849180370106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_29
+      rect:
+        serializedVersion: 2
+        x: 3204
+        y: 0
+        width: 40
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82df3e5e12834e2e0800000000000000
+      internalID: -2097489808205808344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_30
+      rect:
+        serializedVersion: 2
+        x: 3276
+        y: 55
+        width: 98
+        height: 2105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2e329e33aff19a0800000000000000
+      internalID: -6260009856159980840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_31
+      rect:
+        serializedVersion: 2
+        x: 3399
+        y: 0
+        width: 126
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e3d28356a7c6890800000000000000
+      internalID: -7463455907306979693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_32
+      rect:
+        serializedVersion: 2
+        x: 3504
+        y: 42
+        width: 102
+        height: 2118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dabdf633791a19b0800000000000000
+      internalID: -5108742844663874860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_33
+      rect:
+        serializedVersion: 2
+        x: 3592
+        y: 0
+        width: 107
+        height: 2160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794f63d858d8762f0800000000000000
+      internalID: -979658789190437737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkForestTrees6_34
+      rect:
+        serializedVersion: 2
+        x: 3681
+        y: 266
+        width: 155
+        height: 1894
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb6749e02c9301c0800000000000000
+      internalID: -4538612334292669490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DarkForestTrees6_0: -8389347362408430322
+      DarkForestTrees6_1: -590897541891874906
+      DarkForestTrees6_10: -7247665951066501251
+      DarkForestTrees6_11: -3459972741073763637
+      DarkForestTrees6_12: -7751956484602815179
+      DarkForestTrees6_13: 2590006217943357492
+      DarkForestTrees6_14: 629739246914521288
+      DarkForestTrees6_15: -3361384831006633237
+      DarkForestTrees6_16: -1733045275192070894
+      DarkForestTrees6_17: -1589946724058882525
+      DarkForestTrees6_18: 1079772833621876616
+      DarkForestTrees6_19: 2628418278719299017
+      DarkForestTrees6_2: 1423495142973241830
+      DarkForestTrees6_20: -5576113138639571469
+      DarkForestTrees6_21: -2636061148026349988
+      DarkForestTrees6_22: 9199459658023269627
+      DarkForestTrees6_23: -1421494184300777263
+      DarkForestTrees6_24: -5818651372531370369
+      DarkForestTrees6_25: -60428852816284087
+      DarkForestTrees6_26: -7874394248401869335
+      DarkForestTrees6_27: 8295735608241541084
+      DarkForestTrees6_28: -7546054849180370106
+      DarkForestTrees6_29: -2097489808205808344
+      DarkForestTrees6_3: 6004631085391066048
+      DarkForestTrees6_30: -6260009856159980840
+      DarkForestTrees6_31: -7463455907306979693
+      DarkForestTrees6_32: -5108742844663874860
+      DarkForestTrees6_33: -979658789190437737
+      DarkForestTrees6_34: -4538612334292669490
+      DarkForestTrees6_4: -4985715254922455313
+      DarkForestTrees6_5: 1436122582277761350
+      DarkForestTrees6_6: -9042151483848407417
+      DarkForestTrees6_7: -5384389623780377331
+      DarkForestTrees6_8: 6863519690420115320
+      DarkForestTrees6_9: 8154426329808193138
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
