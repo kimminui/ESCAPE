@@ -203,7 +203,126 @@ namespace Escape.MovementPrototype.Tests
             Assert.Greater(pilot.SlideFrames, 0, "배수로는 홀드 슬라이드로 통과한다.");
         }
 
-        private IEnumerator RunToEnd(ChaseAutopilot pilot)
+        [UnityTest]
+        public IEnumerator FirstStep_RespondsToJumpAndSlide()
+        {
+            yield return WaitUntilFixed(() => runnerBody.position.x > 0.5f, 50, "첫발 뒤 자동 전진해야 한다.");
+            Invoke(input, "QueueJump");
+            yield return WaitUntilFixed(() => runnerBody.linearVelocityY > 1f, 3, "첫발 직후 점프 입력에 반응해야 한다.");
+            yield return WaitUntilFixed(() => GetPrivate<bool>(runner, "isGrounded"), 80, "점프 뒤 착지해야 한다.");
+
+            Invoke(input, "SetSlideButtonHeld", true);
+            yield return WaitUntilFixed(() => GetPrivate<bool>(runner, "isSliding"), 3, "첫발 직후 슬라이드 입력에 반응해야 한다.");
+            Invoke(input, "SetSlideButtonHeld", false);
+        }
+
+        [UnityTest]
+        public IEnumerator CloseMonster_CatchesRunnerBlockedByObstacle()
+        {
+            // The stump at x=22 blocks a runner who does not jump while the monster is right behind.
+            Invoke(runner, "Restart", new Vector2(20.4f, 0.01f));
+            Invoke(pursuer, "Restart", new Vector2(17.9f, 0f));
+            yield return new WaitForFixedUpdate();
+            Assert.Less(Get<float>(pursuer, "GapToRunner"), 1f, "몬스터가 바짝 붙은 상태에서 시작한다.");
+            yield return WaitUntilFixed(() => Get<bool>(runner, "HasEnded"), 150, "몬스터가 붙은 상태에서 장애물에 걸리면 포획돼야 한다.");
+            Assert.IsFalse(Get<bool>(runner, "IsFinished"), "결과는 포획이어야 한다.");
+            Assert.IsTrue(CaughtBanner.activeInHierarchy, "포획 배너가 표시돼야 한다.");
+        }
+
+        [UnityTest]
+        public IEnumerator RetryButton_AfterCatch_RestartsBeforeAndAfterCheckpoint()
+        {
+            Vector2 chaseStart = (Vector2)GetField(SessionType, "chaseStartRunner").GetValue(session);
+
+            yield return CatchAt(20.4f);
+            yield return PressRetry();
+            Assert.AreEqual(chaseStart.x, runnerBody.position.x, 0.3f, "체크포인트 전 포획은 첫 추격 지점에서 다시 시작한다.");
+            Assert.IsFalse(CaughtBanner.activeInHierarchy, "재시도하면 포획 배너가 사라진다.");
+            Assert.IsFalse(Get<bool>(runner, "HasEnded"), "재시도 뒤에는 다시 달린다.");
+
+            yield return Place(450f);
+            yield return WaitUntilFixed(() => GetProperty(SessionType, "ActiveCheckpoint").GetValue(session) != null, 80, "도시 입구 체크포인트가 활성화돼야 한다.");
+            // The barrier at x=524 blocks a runner who does not jump.
+            yield return CatchAt(522.4f);
+            yield return PressRetry();
+            Assert.AreEqual(454f, runnerBody.position.x, 0.3f, "체크포인트 이후 포획은 도시 입구에서 다시 시작한다.");
+            Assert.AreEqual(5.5f, runnerBody.position.x - pursuer.transform.position.x, 0.3f, "체크포인트에 지정한 간격으로 다시 시작한다.");
+            Assert.IsFalse(Get<bool>(runner, "HasEnded"), "재시도 뒤에는 다시 달린다.");
+        }
+
+        [UnityTest]
+        public IEnumerator Gate_FinishThenCatch_KeepsReunion()
+        {
+            Component gate = (Component)Object.FindAnyObjectByType(GateType);
+            yield return Place(661f);
+            yield return WaitUntilFixed(() => Get<bool>(runner, "IsFinished"), 100, "철문 안쪽 완료 영역에 들어가면 완주한다.");
+            yield return MoveReachOntoRunner();
+            Assert.IsTrue(Get<bool>(runner, "IsFinished"), "완주 뒤 몬스터가 닿아도 완주가 유지된다.");
+            Assert.IsFalse(CaughtBanner.activeInHierarchy, "완주 뒤에는 포획 배너가 뜨지 않는다.");
+            yield return new WaitForSeconds(3.5f);
+            Assert.IsTrue(((GameObject)GetField(GateType, "endingBanner").GetValue(gate)).activeInHierarchy, "재회 장면이 재생된다.");
+        }
+
+        [UnityTest]
+        public IEnumerator Gate_CatchThenEnter_KeepsCatch()
+        {
+            Component gate = (Component)Object.FindAnyObjectByType(GateType);
+            Sprite openGate = gate.GetComponent<SpriteRenderer>().sprite;
+            yield return Place(658f);
+            yield return MoveReachOntoRunner();
+            yield return WaitUntilFixed(() => Get<bool>(runner, "HasEnded"), 20, "몬스터가 닿으면 포획된다.");
+
+            Bounds trigger = gate.GetComponent<Collider2D>().bounds;
+            runnerBody.position = new Vector2(trigger.center.x, runnerBody.position.y);
+            Physics2D.SyncTransforms();
+            yield return new WaitForSeconds(2f);
+            Assert.IsFalse(Get<bool>(runner, "IsFinished"), "포획 뒤 철문 안으로 들어가도 포획이 유지된다.");
+            Assert.AreSame(openGate, gate.GetComponent<SpriteRenderer>().sprite, "포획 뒤에는 친구가 문을 닫지 않는다.");
+            Assert.IsFalse(((GameObject)GetField(GateType, "endingBanner").GetValue(gate)).activeInHierarchy, "포획 뒤에는 재회 장면이 재생되지 않는다.");
+        }
+
+        [UnityTest]
+        public IEnumerator CleanRun_WhileBoosted_ClearsEveryObstacle()
+        {
+            // Holding the shoe effect for the whole course checks that every landing and slide gap also works at 120%.
+            ChaseAutopilot pilot = ChaseAutopilot.Attach(runner, input, preferLowerPath: false, keepBoosted: true);
+            Time.timeScale = 4f;
+            // A permanent 120% run outpaces the monster by design, so only the clean finish is checked here.
+            yield return RunToEnd(pilot, checkPursuit: false);
+        }
+
+        private GameObject CaughtBanner => (GameObject)GetField(PursuerType, "caughtBanner").GetValue(pursuer);
+
+        private IEnumerator CatchAt(float x)
+        {
+            Invoke(runner, "Restart", new Vector2(x, 0.01f));
+            Invoke(pursuer, "Restart", new Vector2(x - 2.5f, 0f));
+            yield return WaitUntilFixed(() => Get<bool>(runner, "HasEnded"), 200, $"x={x}에서 장애물에 막힌 러너가 포획돼야 한다.");
+            Assert.IsTrue(CaughtBanner.activeInHierarchy, "포획 배너가 표시돼야 한다.");
+        }
+
+        private IEnumerator PressRetry()
+        {
+            // The button ignores the frame that shows the banner, as a held key must not retry instantly.
+            yield return null;
+            yield return null;
+            CaughtBanner.transform.Find("Retry").GetComponent<UnityEngine.UI.Button>().onClick.Invoke();
+            yield return new WaitForFixedUpdate();
+            yield return new WaitForFixedUpdate();
+        }
+
+        private IEnumerator MoveReachOntoRunner()
+        {
+            Rigidbody2D pursuerBody = pursuer.GetComponent<Rigidbody2D>();
+            BoxCollider2D reach = pursuer.GetComponent<BoxCollider2D>();
+            pursuerBody.position = new Vector2(runnerBody.position.x - reach.offset.x, pursuerBody.position.y);
+            pursuerBody.linearVelocity = Vector2.zero;
+            Physics2D.SyncTransforms();
+            yield return new WaitForFixedUpdate();
+            yield return new WaitForFixedUpdate();
+        }
+
+        private IEnumerator RunToEnd(ChaseAutopilot pilot, bool checkPursuit = true)
         {
             float deadline = Time.realtimeSinceStartup + 120f;
             float minGap = float.MaxValue;
@@ -226,8 +345,11 @@ namespace Escape.MovementPrototype.Tests
             string summary = $"최소 간격 {minGap:0.00}, 최대 간격 {maxGap:0.00} (x={maxGapAt:0.0})";
             Debug.Log($"[ForestChase] 무실수 완주 {summary}");
             Assert.IsTrue(Get<bool>(runner, "IsFinished"), $"실수 없이 달리면 포획되지 않고 철문을 통과해야 한다. x={runnerBody.position.x:0.0}, {summary}");
-            Assert.Less(maxGap, 7f, $"몬스터가 장애물에서 뒤처져도 다시 따라붙어 추격이 이어져야 한다. {summary}");
-            Assert.Less(minGap, 2f, $"돌진처럼 몬스터가 바짝 붙는 순간이 있어야 한다. {summary}");
+            if (checkPursuit)
+            {
+                Assert.Less(maxGap, 7f, $"몬스터가 장애물에서 뒤처져도 다시 따라붙어 추격이 이어져야 한다. {summary}");
+                Assert.Less(minGap, 2f, $"돌진처럼 몬스터가 바짝 붙는 순간이 있어야 한다. {summary}");
+            }
         }
 
         private IEnumerator Place(float x)
@@ -270,6 +392,11 @@ namespace Escape.MovementPrototype.Tests
         internal static T Get<T>(Component target, string property)
         {
             return (T)GetProperty(target.GetType(), property).GetValue(target);
+        }
+
+        private static T GetPrivate<T>(Component target, string field)
+        {
+            return (T)GetField(target.GetType(), field).GetValue(target);
         }
 
         internal static object Invoke(Component target, string method, params object[] arguments)
@@ -316,12 +443,13 @@ namespace Escape.MovementPrototype.Tests
         private Rigidbody2D body;
         private Collider2D runnerCollider;
         private bool preferLowerPath;
+        private bool keepBoosted;
         private bool sliding;
 
         internal bool TookUpperShoe { get; private set; }
         internal int SlideFrames { get; private set; }
 
-        internal static ChaseAutopilot Attach(Component runner, Component input, bool preferLowerPath)
+        internal static ChaseAutopilot Attach(Component runner, Component input, bool preferLowerPath, bool keepBoosted = false)
         {
             var pilot = new GameObject("Chase Autopilot").AddComponent<ChaseAutopilot>();
             pilot.runner = runner;
@@ -329,12 +457,17 @@ namespace Escape.MovementPrototype.Tests
             pilot.body = runner.GetComponent<Rigidbody2D>();
             pilot.runnerCollider = runner.GetComponent<Collider2D>();
             pilot.preferLowerPath = preferLowerPath;
+            pilot.keepBoosted = keepBoosted;
             return pilot;
         }
 
         private void FixedUpdate()
         {
             Vector2 feet = body.position;
+            if (keepBoosted)
+            {
+                ForestChaseTests.Invoke(runner, "ApplySpeedBoost", 1.2f, 1.5f);
+            }
             if (feet.y > 1.9f && Mathf.Abs(feet.x - 376f) < 1f)
             {
                 TookUpperShoe = true;
