@@ -15,11 +15,32 @@ namespace Escape.MovementPrototype
         [Tooltip("Space kept between the bottom of the target sprite and the bottom of the screen while the camera is raised.")]
         [SerializeField, Min(0f)] private float bottomMargin = 0.5f;
         [SerializeField, Min(0f)] private float verticalSmoothTime = 0.12f;
+        [Tooltip("SetLookAhead로 앞쪽 거리를 바꿀 때 새 값에 다가가는 시간(초).")]
+        [SerializeField, Min(0f)] private float lookAheadSmoothTime = 0.6f;
 
         private Camera viewCamera;
         private Renderer targetRenderer;
         private float baseHeight;
         private float verticalVelocity;
+        private float currentLookAhead;
+        private float lookAheadVelocity;
+        private float authoredLookAhead;
+
+        /// <summary>Inspector에 지정한 기본 앞쪽 거리. 추격 중에 화면 중심이 러너보다 앞서는 거리다.</summary>
+        public float DefaultLookAhead => authoredLookAhead;
+
+        /// <summary>러너보다 화면 중심이 앞서는 거리를 바꾼다. 오프닝처럼 러너 뒤를 보여 줄 때 쓴다.</summary>
+        /// <param name="distance">러너 기준 화면 중심의 수평 거리. 음수이면 러너 왼쪽을 보여 준다.</param>
+        /// <param name="immediate"><c>true</c>이면 즉시 바꾸고, <c>false</c>이면 부드럽게 다가간다.</param>
+        public void SetLookAhead(float distance, bool immediate)
+        {
+            lookAhead = distance;
+            if (immediate)
+            {
+                currentLookAhead = distance;
+                lookAheadVelocity = 0f;
+            }
+        }
 
         private void Awake()
         {
@@ -27,12 +48,15 @@ namespace Escape.MovementPrototype
             targetRenderer = target.GetComponent<Renderer>();
             // The authored height is the ground framing. The camera only rises above it.
             baseHeight = transform.position.y;
+            currentLookAhead = lookAhead;
+            authoredLookAhead = lookAhead;
         }
 
         private void LateUpdate()
         {
             Vector3 position = transform.position;
-            position.x = target.position.x + lookAhead;
+            currentLookAhead = Mathf.SmoothDamp(currentLookAhead, lookAhead, ref lookAheadVelocity, lookAheadSmoothTime);
+            position.x = target.position.x + currentLookAhead;
             position.y = GetFollowHeight(position.y);
             transform.position = position;
         }
