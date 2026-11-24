@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4684ebdf6bef442c857a2a2ac6afb468, type: 3}
+  m_Name: IntakeCourseArt
+  m_EditorClassIdentifier: Assembly-CSharp::Escape.MovementPrototype.IntakeCourseArt
+  stickyLeft: {fileID: 21300000, guid: 44e9d253e94fcf41821ab3fb0c34fcca, type: 3}
+  stickyMiddle: {fileID: 21300000, guid: 079c54a1cbdf824f5a0966fa5066eb58, type: 3}
+  stickyRight: {fileID: 21300000, guid: 3faccbab0245d2550a8c2db9a5ed5105, type: 3}
+  speedShoe: {fileID: 21300000, guid: 1f4bd2466b6f9ceba0c3a7cd70726ea5, type: 3}
+  checkpointInactive: {fileID: 21300000, guid: 5a57d99e5c6cde91382ab7c346a61633, type: 3}
+  checkpointActive: {fileID: 21300000, guid: 26e7e819d29c403073cdec8ec467c40f, type: 3}
+  swampFrames:
+  - {fileID: 385226330763697666, guid: b4f189af11644ec1c7aeb71b13282b87, type: 3}
+  - {fileID: 850456414862133918, guid: b4f189af11644ec1c7aeb71b13282b87, type: 3}
+  - {fileID: 961847028521722904, guid: b4f189af11644ec1c7aeb71b13282b87, type: 3}
+  - {fileID: 1133695365851638662, guid: b4f189af11644ec1c7aeb71b13282b87, type: 3}
+  boostFrames:
+  - {fileID: 626011911936675006, guid: 052f26101f19390e75fc3133872404a1, type: 3}
+  - {fileID: 440804133351112927, guid: 052f26101f19390e75fc3133872404a1, type: 3}
+  - {fileID: 807746426333545002, guid: 052f26101f19390e75fc3133872404a1, type: 3}
+  - {fileID: 472421529312440151, guid: 052f26101f19390e75fc3133872404a1, type: 3}
+  anticipateFrames:
+  - {fileID: 985617166064435413, guid: a2e7b9953aff1959afd2c810a150840e, type: 3}
+  - {fileID: 136005165776393763, guid: a2e7b9953aff1959afd2c810a150840e, type: 3}
+  - {fileID: 1049189383646127411, guid: a2e7b9953aff1959afd2c810a150840e, type: 3}
+  speedShoePickup: {fileID: 8300000, guid: e44852a41671f3e3b0a533c4a9ba184c, type: 3}
+  nightSky: {fileID: 21300000, guid: c9abbab1b98639a71ba14abff93c12c3, type: 3}
+  moon: {fileID: 21300000, guid: 38b6589fffe5badd3c790a623cec1ea3, type: 3}
+  forestFar: {fileID: 21300000, guid: 8205b65ca784089d8b53a91404582898, type: 3}
+  forestMid: {fileID: 21300000, guid: 8759275e1f07820ae876716a50016e7b, type: 3}
+  cityFar: {fileID: 21300000, guid: 4d294a0d1249255358c71d83e163059a, type: 3}
+  cityMid: {fileID: 21300000, guid: b8144e03459aa3d2a1eb8392c0b8098d, type: 3}
+  dirtTile: {fileID: 21300000, guid: a39c444ed4443455b05aef87d7d0b760, type: 3}
+  dirtFill: {fileID: 21300000, guid: fa7b533812e44a435c541a8c019a167d, type: 3}
+  asphaltTile: {fileID: 21300000, guid: c0415bda43390b9c3b9fa83d7895cdaf, type: 3}
+  asphaltFill: {fileID: 21300000, guid: ee2dc4c46c5bb643f987c66eb10ef8e4, type: 3}
+  stump: {fileID: 21300000, guid: e0169f53885e6d690a3846065f3a3e40, type: 3}
+  stone: {fileID: 21300000, guid: 39cdf1d249d7ef0904414d78df3ae71c, type: 3}
+  log: {fileID: 21300000, guid: df579716fe44d254a6e89ac33238c46c, type: 3}
+  culvert: {fileID: 21300000, guid: 2b54b4463b12fff0de7f50827b044db7, type: 3}
+  streetlight: {fileID: 21300000, guid: 3ccb790a69b365053c0f97a58d8a20cb, type: 3}
+  fence: {fileID: 21300000, guid: 39fc7f75a8593e8c4d8888cc85e9b9c0, type: 3}
+  roadMarks: {fileID: 21300000, guid: 64737f3f4be99cfdda94d97f8ce2d40d, type: 3}
+  brush: {fileID: 21300000, guid: a7c229fda986d5c5f5a8583db348724a, type: 3}
+  alarmIdle: {fileID: 21300000, guid: 51f3049932c641fa30c28527911d905f, type: 3}
+  alarmActive: {fileID: 21300000, guid: 366caa6f360d7e26458ef95392ef3aa0, type: 3}
+  routeSign: {fileID: 21300000, guid: cb70b6d42501956f93614654aeaa2a88, type: 3}

@@ -1,0 +1,197 @@
+fileFormatVersion: 2
+guid: 58877dcb48429849574fc9c1c812e820
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 876363299578679131
+    second: IntakeFriendReunion_00
+  - first:
+      213: 999054959155152254
+    second: IntakeFriendReunion_01
+  - first:
+      213: 475150586929731131
+    second: IntakeFriendReunion_02
+  - first:
+      213: 223087964995519158
+    second: IntakeFriendReunion_03
+  - first:
+      213: 462147455808136749
+    second: IntakeFriendReunion_04
+  - first:
+      213: 726819125862043394
+    second: IntakeFriendReunion_05
+  - first:
+      213: 816026504558285248
+    second: IntakeFriendReunion_06
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.08928571428571429}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IntakeFriendReunion_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bc93c2e8fbdc25abee47937520f3811
+      internalID: 876363299578679131
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeFriendReunion_01
+      rect: {serializedVersion: 2, x: 48, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c463727c3da2ccedc03cfec997dee884
+      internalID: 999054959155152254
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeFriendReunion_02
+      rect: {serializedVersion: 2, x: 96, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2200794bf706b273e15a18f4f361efff
+      internalID: 475150586929731131
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeFriendReunion_03
+      rect: {serializedVersion: 2, x: 144, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6be8b965bdffdb9e377efe3e5eedb4b
+      internalID: 223087964995519158
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeFriendReunion_04
+      rect: {serializedVersion: 2, x: 192, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45336abf9d0bbc2674910eb247f24cb6
+      internalID: 462147455808136749
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeFriendReunion_05
+      rect: {serializedVersion: 2, x: 240, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ffcf88c1cd1ccf608ce3f4eea140603
+      internalID: 726819125862043394
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeFriendReunion_06
+      rect: {serializedVersion: 2, x: 288, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e23d284f10680b3fab039e7c8f5615c3
+      internalID: 816026504558285248
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: b4bf4365520ac00e5828a2a7b84c94d1
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      IntakeFriendReunion_00: 876363299578679131
+      IntakeFriendReunion_01: 999054959155152254
+      IntakeFriendReunion_02: 475150586929731131
+      IntakeFriendReunion_03: 223087964995519158
+      IntakeFriendReunion_04: 462147455808136749
+      IntakeFriendReunion_05: 726819125862043394
+      IntakeFriendReunion_06: 816026504558285248
+  assetBundleName:
+  assetBundleVariant:

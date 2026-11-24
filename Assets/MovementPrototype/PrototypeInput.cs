@@ -22,8 +22,9 @@ namespace Escape.MovementPrototype
         private bool slidePressPending;
         private bool focused = true;
         private bool paused;
+        private bool runInputLocked;
 
-        private bool CanReadInput => isActiveAndEnabled && focused && !paused;
+        private bool CanReadInput => isActiveAndEnabled && focused && !paused && !runInputLocked;
 
         /// <summary>게임 조작이 활성화된 상태에서 키 또는 화면의 슬라이드 버튼을 누르는 중인지 나타낸다.</summary>
         public bool SlideHeld => CanReadInput && (crouchHeld || slideButtonHeld);
@@ -99,6 +100,14 @@ namespace Escape.MovementPrototype
             bool pressed = slidePressPending && CanReadInput;
             slidePressPending = false;
             return pressed;
+        }
+
+        /// <summary>Intake가 조작을 넘기거나 주행을 멈출 때 입력 상태를 초기화하고 새 누름을 허용하거나 차단한다.</summary>
+        /// <param name="locked">새 점프와 슬라이드를 차단하려면 <c>true</c>.</param>
+        internal void SetRunInputLocked(bool locked)
+        {
+            ResetInput();
+            runInputLocked = locked;
         }
 
         /// <summary>입력이 활성화된 동안 점프 버튼을 새로 눌렀을 때 입력 한 건을 저장한다.</summary>

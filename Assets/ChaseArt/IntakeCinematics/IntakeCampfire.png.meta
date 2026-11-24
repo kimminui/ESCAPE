@@ -1,0 +1,137 @@
+fileFormatVersion: 2
+guid: 4c8e9fd143561ce8d1432f77b441448a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 285017021286609321
+    second: IntakeCampfire_00
+  - first:
+      213: 7238849426895608
+    second: IntakeCampfire_01
+  - first:
+      213: 212087161031331758
+    second: IntakeCampfire_02
+  - first:
+      213: 30560284898562701
+    second: IntakeCampfire_03
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.015625}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IntakeCampfire_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 96, height: 64}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a879118fa79f4c40321f2fececfc81fe
+      internalID: 285017021286609321
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeCampfire_01
+      rect: {serializedVersion: 2, x: 96, y: 0, width: 96, height: 64}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9a3712391858d3ae48533ff3117b9a0
+      internalID: 7238849426895608
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeCampfire_02
+      rect: {serializedVersion: 2, x: 192, y: 0, width: 96, height: 64}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 810b57aa9166a3607307dc03468e5266
+      internalID: 212087161031331758
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeCampfire_03
+      rect: {serializedVersion: 2, x: 288, y: 0, width: 96, height: 64}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 777d23a4e61f429daeb91587f2c6ab06
+      internalID: 30560284898562701
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: f09b31b3761f9cf69dabf686022b82af
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      IntakeCampfire_00: 285017021286609321
+      IntakeCampfire_01: 7238849426895608
+      IntakeCampfire_02: 212087161031331758
+      IntakeCampfire_03: 30560284898562701
+  assetBundleName:
+  assetBundleVariant:

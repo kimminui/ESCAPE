@@ -1,0 +1,217 @@
+fileFormatVersion: 2
+guid: 11f3061079f0c6a1e33bc57f8be4b94b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 151391598261738040
+    second: IntakeCampEmbers_00
+  - first:
+      213: 990996859705890941
+    second: IntakeCampEmbers_01
+  - first:
+      213: 561087712400313694
+    second: IntakeCampEmbers_02
+  - first:
+      213: 409830927899904343
+    second: IntakeCampEmbers_03
+  - first:
+      213: 282072658874048149
+    second: IntakeCampEmbers_04
+  - first:
+      213: 36741203525357750
+    second: IntakeCampEmbers_05
+  - first:
+      213: 1076494786269608539
+    second: IntakeCampEmbers_06
+  - first:
+      213: 108961473814709792
+    second: IntakeCampEmbers_07
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.0125}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IntakeCampEmbers_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 144, height: 80}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c0ef2a4269eab46c6dbf84325c08e80
+      internalID: 151391598261738040
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeCampEmbers_01
+      rect: {serializedVersion: 2, x: 144, y: 0, width: 144, height: 80}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6bc9f5e9ff20fb97b28073f3c74249a
+      internalID: 990996859705890941
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeCampEmbers_02
+      rect: {serializedVersion: 2, x: 288, y: 0, width: 144, height: 80}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8326b41feb9068b656258d883731cf3c
+      internalID: 561087712400313694
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeCampEmbers_03
+      rect: {serializedVersion: 2, x: 432, y: 0, width: 144, height: 80}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72c63572536b7b5e833f1198b6511276
+      internalID: 409830927899904343
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeCampEmbers_04
+      rect: {serializedVersion: 2, x: 576, y: 0, width: 144, height: 80}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c6bcd72fb2bb006f90e8c433410ad12
+      internalID: 282072658874048149
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeCampEmbers_05
+      rect: {serializedVersion: 2, x: 720, y: 0, width: 144, height: 80}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2daff6d1d1916fe84d24e6335e59e986
+      internalID: 36741203525357750
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeCampEmbers_06
+      rect: {serializedVersion: 2, x: 864, y: 0, width: 144, height: 80}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ddda54bc2229d99202acc0d8bad7773
+      internalID: 1076494786269608539
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeCampEmbers_07
+      rect: {serializedVersion: 2, x: 1008, y: 0, width: 144, height: 80}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e93ccd1e9c58c7baa7ff38cebc33e4b9
+      internalID: 108961473814709792
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 4964a854deddde500e1f36849ad978b4
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      IntakeCampEmbers_00: 151391598261738040
+      IntakeCampEmbers_01: 990996859705890941
+      IntakeCampEmbers_02: 561087712400313694
+      IntakeCampEmbers_03: 409830927899904343
+      IntakeCampEmbers_04: 282072658874048149
+      IntakeCampEmbers_05: 36741203525357750
+      IntakeCampEmbers_06: 1076494786269608539
+      IntakeCampEmbers_07: 108961473814709792
+  assetBundleName:
+  assetBundleVariant:

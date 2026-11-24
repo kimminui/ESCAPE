@@ -95,6 +95,12 @@ namespace Escape.MovementPrototype
 
         private void Awake()
         {
+            if (TryGetComponent(out IntakeCourse intake))
+            {
+                intake.Build(crate, stairs, shutter, ground, foundation, exit, pursuer);
+                return;
+            }
+
             float finishX = SectionOrder.Length * SectionLength;
             SetLocalX(exit, finishX);
             ExtendFloor(finishX);

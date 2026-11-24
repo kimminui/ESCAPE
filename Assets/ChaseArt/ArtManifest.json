@@ -900,6 +900,390 @@
       "fps": 6,
       "loop": true,
       "hasTransparency": true
+    },
+    {
+      "name": "IntakePlayerSeated",
+      "category": "IntakeCinematics",
+      "width": 48,
+      "height": 56,
+      "frameCount": 2,
+      "pivotX": 0.5,
+      "pivotY": 0.08928571428571429,
+      "fps": 2,
+      "loop": true,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakePlayerStartled",
+      "category": "IntakeCinematics",
+      "width": 48,
+      "height": 56,
+      "frameCount": 2,
+      "pivotX": 0.5,
+      "pivotY": 0.08928571428571429,
+      "fps": 5,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakePlayerFirstStep",
+      "category": "IntakeCinematics",
+      "width": 48,
+      "height": 56,
+      "frameCount": 4,
+      "pivotX": 0.5,
+      "pivotY": 0.08928571428571429,
+      "fps": 6,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeFriendCamp",
+      "category": "IntakeCinematics",
+      "width": 48,
+      "height": 56,
+      "frameCount": 4,
+      "pivotX": 0.5,
+      "pivotY": 0.08928571428571429,
+      "fps": 4,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeFriendReunion",
+      "category": "IntakeCinematics",
+      "width": 48,
+      "height": 56,
+      "frameCount": 7,
+      "pivotX": 0.5,
+      "pivotY": 0.08928571428571429,
+      "fps": 8,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeMonsterReveal",
+      "category": "IntakeCinematics",
+      "width": 96,
+      "height": 96,
+      "frameCount": 5,
+      "pivotX": 0.5,
+      "pivotY": 0.07291666666666667,
+      "fps": 8,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeCampfire",
+      "category": "IntakeCinematics",
+      "width": 96,
+      "height": 64,
+      "frameCount": 4,
+      "pivotX": 0.5,
+      "pivotY": 0.015625,
+      "fps": 8,
+      "loop": true,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeCampEmbers",
+      "category": "IntakeCinematics",
+      "width": 144,
+      "height": 80,
+      "frameCount": 8,
+      "pivotX": 0.5,
+      "pivotY": 0.0125,
+      "fps": 12,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeCampBush",
+      "category": "IntakeCinematics",
+      "width": 120,
+      "height": 48,
+      "frameCount": 4,
+      "pivotX": 0.5,
+      "pivotY": 0.020833333333333332,
+      "fps": 8,
+      "loop": true,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeFriendHat",
+      "category": "IntakeCinematics",
+      "width": 24,
+      "height": 16,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0.125,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeIronGate",
+      "category": "IntakeCinematics",
+      "width": 96,
+      "height": 120,
+      "frameCount": 6,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 12,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeNightSky",
+      "category": "IntakeEnvironment",
+      "width": 640,
+      "height": 360,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": false
+    },
+    {
+      "name": "IntakeForestFar",
+      "category": "IntakeEnvironment",
+      "width": 640,
+      "height": 360,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeForestMid",
+      "category": "IntakeEnvironment",
+      "width": 640,
+      "height": 360,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeCityFar",
+      "category": "IntakeEnvironment",
+      "width": 640,
+      "height": 360,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeCityMid",
+      "category": "IntakeEnvironment",
+      "width": 640,
+      "height": 360,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeMoon",
+      "category": "IntakeEnvironment",
+      "width": 64,
+      "height": 64,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeDirtTile",
+      "category": "IntakeEnvironment",
+      "width": 32,
+      "height": 32,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 1,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": false
+    },
+    {
+      "name": "IntakeDirtFill",
+      "category": "IntakeEnvironment",
+      "width": 32,
+      "height": 32,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 1,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": false
+    },
+    {
+      "name": "IntakeAsphaltTile",
+      "category": "IntakeEnvironment",
+      "width": 32,
+      "height": 32,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 1,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": false
+    },
+    {
+      "name": "IntakeAsphaltFill",
+      "category": "IntakeEnvironment",
+      "width": 32,
+      "height": 32,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 1,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": false
+    },
+    {
+      "name": "IntakeStump",
+      "category": "IntakeEnvironment",
+      "width": 32,
+      "height": 32,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeStone",
+      "category": "IntakeEnvironment",
+      "width": 48,
+      "height": 16,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeLog",
+      "category": "IntakeEnvironment",
+      "width": 96,
+      "height": 32,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeCulvert",
+      "category": "IntakeEnvironment",
+      "width": 32,
+      "height": 18,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": false
+    },
+    {
+      "name": "IntakeStreetlight",
+      "category": "IntakeEnvironment",
+      "width": 144,
+      "height": 156,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeFence",
+      "category": "IntakeEnvironment",
+      "width": 128,
+      "height": 72,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeRoadMarks",
+      "category": "IntakeEnvironment",
+      "width": 64,
+      "height": 32,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 1,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeBrush",
+      "category": "IntakeEnvironment",
+      "width": 128,
+      "height": 33,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeAlarmIdle",
+      "category": "IntakeEnvironment",
+      "width": 32,
+      "height": 32,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeAlarmActive",
+      "category": "IntakeEnvironment",
+      "width": 32,
+      "height": 32,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "IntakeRouteSign",
+      "category": "IntakeEnvironment",
+      "width": 64,
+      "height": 68,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
     }
   ],
   "audio": [
@@ -941,6 +1325,30 @@
     },
     {
       "name": "PursuitMusic",
+      "loop": true
+    },
+    {
+      "name": "IntakeForestWind",
+      "loop": true
+    },
+    {
+      "name": "IntakeCampfireCrackle",
+      "loop": true
+    },
+    {
+      "name": "IntakeBranchSnap",
+      "loop": false
+    },
+    {
+      "name": "IntakeDashRoar",
+      "loop": false
+    },
+    {
+      "name": "IntakeGateClose",
+      "loop": false
+    },
+    {
+      "name": "IntakeMonsterFootsteps",
       "loop": true
     }
   ]

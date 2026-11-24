@@ -27,7 +27,10 @@ def asset_key(path, base=PACK.parent):
 
 def write_if_changed(path, data):
     if isinstance(data, str):
-        data = data.encode()
+        # Keep the checkout's current line endings when the generated text is identical.
+        if path.exists() and path.read_text(encoding="utf-8") == data:
+            return
+        data = data.encode("utf-8")
     path.parent.mkdir(parents=True, exist_ok=True)
     if not path.exists() or path.read_bytes() != data:
         path.write_bytes(data)
@@ -39,6 +42,13 @@ def base_meta(key):
 
 def write_meta(path, content):
     write_if_changed(path.with_name(path.name + ".meta"), content)
+
+
+def layer_entry(name):
+    entry = zipfile.ZipInfo(name)
+    # Keep the existing OpenRaster archive bytes across platforms.
+    entry.create_system = 3
+    return entry
 
 
 def make_folder(path):
@@ -163,14 +173,14 @@ class Pack:
         stack = ET.SubElement(root, "stack")
         archive = io.BytesIO()
         with zipfile.ZipFile(archive, "w") as z:
-            z.writestr(zipfile.ZipInfo("mimetype"), "image/openraster")
+            z.writestr(layer_entry("mimetype"), "image/openraster")
             for i, (label, layer) in enumerate(reversed(layers)):
                 src = f"data/layer{i:02}.png"
                 ET.SubElement(stack, "layer", name=label, src=src, x="0", y="0", opacity="1.0",
                               visibility="visible", attrib={"composite-op": "svg:src-over"})
-                z.writestr(zipfile.ZipInfo(src), layer.png())
-            z.writestr(zipfile.ZipInfo("stack.xml"), ET.tostring(root, encoding="utf-8"))
-            z.writestr(zipfile.ZipInfo("mergedimage.png"), merged.png())
+                z.writestr(layer_entry(src), layer.png())
+            z.writestr(layer_entry("stack.xml"), ET.tostring(root, encoding="utf-8"))
+            z.writestr(layer_entry("mergedimage.png"), merged.png())
         write_if_changed(SOURCES / category / (name + ".ora"), archive.getvalue())
 
     def audio(self, name, data, *, loop=False):
@@ -209,6 +219,8 @@ class Pack:
 def main():
     import Audio
     import Characters
+    import IntakeCinematic
+    import IntakeEnvironment
     import Interface
     import Terrain
     from Preview import export_preview, write_layout
@@ -217,7 +229,7 @@ def main():
     parser.add_argument("--preview-dir", type=Path, help="Also export three 2400×1080 stage previews.")
     args = parser.parse_args()
     output = Pack()
-    for module in (Characters, Terrain, Interface, Audio):
+    for module in (Characters, Terrain, Interface, Audio, IntakeCinematic, IntakeEnvironment):
         module.build(output)
     output.manifest()
     layout = PACK / "PreviewLayout.json"

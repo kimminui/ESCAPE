@@ -1,0 +1,137 @@
+fileFormatVersion: 2
+guid: 33b66d2a249a6bfcf4305b5863ae83b4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 439275675558077168
+    second: IntakePlayerFirstStep_00
+  - first:
+      213: 1080209941992262735
+    second: IntakePlayerFirstStep_01
+  - first:
+      213: 819107006269043436
+    second: IntakePlayerFirstStep_02
+  - first:
+      213: 41048643120748039
+    second: IntakePlayerFirstStep_03
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.08928571428571429}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IntakePlayerFirstStep_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6acac257fd963e4cba590cea579d7d47
+      internalID: 439275675558077168
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakePlayerFirstStep_01
+      rect: {serializedVersion: 2, x: 48, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de68cc44b3f06c1e1aeda8d46402322a
+      internalID: 1080209941992262735
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakePlayerFirstStep_02
+      rect: {serializedVersion: 2, x: 96, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b119e9b8dd6a7edd3770f94dd9c07c97
+      internalID: 819107006269043436
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakePlayerFirstStep_03
+      rect: {serializedVersion: 2, x: 144, y: 0, width: 48, height: 56}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928571428571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca0ca47b18f0911abcb1839c4ba18c37
+      internalID: 41048643120748039
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: de02297f68f9171d2cb957e4fb25c718
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      IntakePlayerFirstStep_00: 439275675558077168
+      IntakePlayerFirstStep_01: 1080209941992262735
+      IntakePlayerFirstStep_02: 819107006269043436
+      IntakePlayerFirstStep_03: 41048643120748039
+  assetBundleName:
+  assetBundleVariant:

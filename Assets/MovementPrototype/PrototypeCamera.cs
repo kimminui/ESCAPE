@@ -37,6 +37,13 @@ namespace Escape.MovementPrototype
             transform.position = position;
         }
 
+        /// <summary>Intake 재시도로 대상이 순간 이동했을 때 현재 프레임에 다시 지면 높이로 맞춘다.</summary>
+        internal void SnapToRunStart()
+        {
+            verticalVelocity = 0f;
+            transform.position = new Vector3(target.position.x + lookAhead, baseHeight, transform.position.z);
+        }
+
         private float GetFollowHeight(float currentHeight)
         {
             float halfHeight = viewCamera.orthographicSize;
