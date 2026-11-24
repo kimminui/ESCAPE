@@ -1298,6 +1298,54 @@
       "hasTransparency": true
     },
     {
+      "name": "CityShutter",
+      "category": "Forest",
+      "width": 96,
+      "height": 32,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": false
+    },
+    {
+      "name": "BrickWall",
+      "category": "Forest",
+      "width": 32,
+      "height": 32,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": false
+    },
+    {
+      "name": "CityCheckpointOff",
+      "category": "Forest",
+      "width": 64,
+      "height": 96,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "CityCheckpointOn",
+      "category": "Forest",
+      "width": 64,
+      "height": 96,
+      "frameCount": 1,
+      "pivotX": 0.5,
+      "pivotY": 0,
+      "fps": 0,
+      "loop": false,
+      "hasTransparency": true
+    },
+    {
       "name": "SwampLeft",
       "category": "Forest",
       "width": 32,
@@ -1463,6 +1511,18 @@
       "pivotY": 0.5,
       "fps": 0,
       "loop": false,
+      "hasTransparency": true
+    },
+    {
+      "name": "MudFootEffect",
+      "category": "Forest",
+      "width": 40,
+      "height": 32,
+      "frameCount": 4,
+      "pivotX": 0.5,
+      "pivotY": 0.0625,
+      "fps": 11,
+      "loop": true,
       "hasTransparency": true
     },
     {

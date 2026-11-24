@@ -462,6 +462,50 @@ def fence_prop():
     return img
 
 
+def city_shutter():
+    # A roll-up shop shutter: the hazard strip on the bottom edge marks the one-unit slide gap below it.
+    img = Image(96, 32)
+    img.rect(0, 0, 96, 32, "#1b1f29")
+    img.rect(2, 0, 92, 26, "#5b6372")
+    for y in range(2, 26, 4):
+        img.rect(2, y, 92, 1, "#3c424f")
+        img.rect(2, y + 1, 92, 1, "#7c8596")
+    img.rect(2, 26, 92, 5, "#1b1f29")
+    for x in range(2, 94, 8):
+        img.polygon([(x, 31), (x + 4, 26), (x + 8, 26), (x + 4, 31)], "#e2b33c")
+    img.rect(44, 20, 8, 3, "#2a2f3a")
+    return img
+
+
+def brick_tile():
+    img = Image(32, 32)
+    img.rect(0, 0, 32, 32, "#2a1f24")
+    for row, y in enumerate(range(0, 32, 8)):
+        offset = 0 if row % 2 == 0 else 8
+        for x in range(-offset, 32, 16):
+            img.rect(x + 1, y + 1, 14, 6, "#5a3434" if (x // 16 + row) % 3 else "#4c2c2e")
+            img.rect(x + 1, y + 1, 14, 1, "#73463f")
+    return img
+
+
+def city_checkpoint(active):
+    # A crossing signal at the city entrance; the light turns green once the restart point is saved.
+    img = Image(64, 96)
+    img.rect(30, 20, 4, 76, "#2a2f3a")
+    img.rect(31, 20, 1, 76, "#4c5466")
+    img.rect(22, 8, 20, 36, "#14171f")
+    img.rect(23, 9, 18, 34, "#262b36")
+    for i, (y, color_on) in enumerate(((12, "#ff5a3c"), (26, "#57e38a"))):
+        lit = (i == 1) == active
+        img.ellipse(26, y, 12, 12, "#0b0d12")
+        img.ellipse(27, y + 1, 10, 10, color_on if lit else "#33363d")
+        if lit:
+            img.ellipse(18, y - 7, 28, 26, (*rgb(color_on)[:3], 60))
+            img.rect(29, y + 3, 2, 2, "#ffffff")
+    img.rect(24, 88, 16, 8, "#1b1f29")
+    return img
+
+
 def gate(opened):
     img = Image(96, 128)
     for x in (0, 80):
@@ -606,6 +650,22 @@ def monster_eyes():
     return eyes
 
 
+def mud_splash(frame):
+    # Same footprint and pivot as StickyFootEffect so it can replace it on the runner's feet.
+    img = Image(40, 32)
+    img.ellipse(10 - frame, 27, 20 + frame * 2, 4, (43, 52, 22, 230))
+    img.polygon([(12 - frame, 29), (16, 24 - frame % 2), (20, 27), (25, 23 + frame % 2), (30 + frame, 29)], (75, 90, 38, 255))
+    img.line(15, 29, 26, 29, (125, 143, 58, 255))
+    rng = Random(frame * 7 + 3)
+    for _ in range(4):
+        # Droplets arc backward and fall as the loop advances.
+        x = rng.randint(6, 16) - frame * 2
+        y = 22 - rng.randint(0, 6) + frame * 2
+        img.rect(x, y, 2, 2, (98, 112, 46, 255 - frame * 40))
+        img.pixel(x, y, (168, 184, 96, 255 - frame * 40))
+    return img
+
+
 def danger_edge():
     # A red glow that fades toward the screen centre, with claw marks so it still reads in greyscale.
     img = Image(48, 180)
@@ -730,6 +790,8 @@ def build(out):
         ("StreetLight", street_light_prop()), ("Fence", fence_prop()),
         ("GateOpen", gate(True)), ("GateClosed", gate(False)),
         ("CampBush", bush()),
+        ("CityShutter", city_shutter()), ("BrickWall", brick_tile()),
+        ("CityCheckpointOff", city_checkpoint(False)), ("CityCheckpointOn", city_checkpoint(True)),
     )
     for name, art in terrain:
         out.sprite("Forest", name, art, pivot=(.5, 0))
@@ -748,6 +810,10 @@ def build(out):
 
     out.sprite("Forest", "MonsterEyes", monster_eyes(), pivot=(.5, 7 / 96))
     out.sprite("Forest", "DangerEdge", danger_edge(), pivot=(0, .5))
+    mud = Image(40 * 4, 32)
+    for i in range(4):
+        mud.blit(mud_splash(i), 40 * i, 0)
+    out.sprite("Forest", "MudFootEffect", mud, frame=(40, 32), pivot=(.5, 2 / 32), fps=11, loop=True)
     fire = Image(48 * 4, 48)
     for i in range(4):
         fire.blit(campfire(i), 48 * i, 0)
