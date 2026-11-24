@@ -2704,10 +2704,10 @@ MonoBehaviour:
     - startX: -9999
       sprite: {fileID: 21300000, guid: 2fc040c076d27955305c9286bc7b28c1, type: 3}
       transitionIn: {fileID: 0}
-    - startX: 300
+    - startX: 175
       sprite: {fileID: 21300000, guid: 9861a44808ffd44604a655bf053116ea, type: 3}
       transitionIn: {fileID: 21300000, guid: a24845738c10b6729c34ef958014b9ec, type: 3}
-    - startX: 462
+    - startX: 335
       sprite: {fileID: 21300000, guid: 00e139060792b893d3c8e5c03c2b3811, type: 3}
       transitionIn: {fileID: 21300000, guid: c4f117bfc1dc1d21f72724a307104ccc, type: 3}
   - name: Mid
@@ -2719,10 +2719,10 @@ MonoBehaviour:
     - startX: -9999
       sprite: {fileID: 21300000, guid: f1b60a242132f5f9201e8f503125d111, type: 3}
       transitionIn: {fileID: 0}
-    - startX: 300
+    - startX: 260
       sprite: {fileID: 21300000, guid: 4d2667a9e2daab2a9deb234395165698, type: 3}
       transitionIn: {fileID: 21300000, guid: 5240dfb4f0eceb68c32555bbfc11904d, type: 3}
-    - startX: 462
+    - startX: 420
       sprite: {fileID: 21300000, guid: f5453ed4c5a7767b9b675a7515f15512, type: 3}
       transitionIn: {fileID: 21300000, guid: 7e98c1f5b3c968e4eb13c8dacdee9359, type: 3}
   - name: Near
@@ -2734,10 +2734,10 @@ MonoBehaviour:
     - startX: -9999
       sprite: {fileID: 21300000, guid: 40e8398753264d43d601c1c889e8cb4f, type: 3}
       transitionIn: {fileID: 0}
-    - startX: 300
+    - startX: 280
       sprite: {fileID: 21300000, guid: fccc010a7f3ccc0ceb16cc45956a67f3, type: 3}
       transitionIn: {fileID: 21300000, guid: 6082ad55d7aef84f58d42cfd9d9f83ff, type: 3}
-    - startX: 462
+    - startX: 440
       sprite: {fileID: 21300000, guid: 0a293b58231bf5a32227dc0891102a99, type: 3}
       transitionIn: {fileID: 21300000, guid: c60f3fb72f848185d5fee5e69f496c25, type: 3}
 --- !u!1 &1829250797
