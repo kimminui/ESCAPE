@@ -36,6 +36,10 @@ namespace Escape.MovementPrototype
             Apply();
         }
 
+        /// <summary>재생을 시작하지 않고 프레임과 재생 설정만 바꾼다.</summary>
+        /// <param name="newFrames">재생할 프레임.</param>
+        /// <param name="fps">초당 프레임 수.</param>
+        /// <param name="repeat">마지막 프레임 뒤에 처음으로 돌아갈지 여부.</param>
         internal void Configure(Sprite[] newFrames, float fps, bool repeat)
         {
             frames = newFrames;

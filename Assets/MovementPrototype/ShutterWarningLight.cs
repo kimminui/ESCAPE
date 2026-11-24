@@ -16,6 +16,10 @@ namespace Escape.MovementPrototype
 
         private SpriteRenderer spriteRenderer;
 
+        /// <summary>코스를 배치할 때 거리를 잴 러너와 경고등 그림을 지정한다.</summary>
+        /// <param name="target">다가오는 거리를 잴 러너.</param>
+        /// <param name="off">꺼진 경고등 그림.</param>
+        /// <param name="on">켜진 경고등 그림.</param>
         internal void Configure(PrototypeRunner target, Sprite off, Sprite on)
         {
             runner = target;

@@ -18,6 +18,9 @@ namespace Escape.MovementPrototype
         /// <summary>신발이 이미 획득되어 월드에서 사라진 상태인지 나타낸다.</summary>
         public bool IsCollected => collected;
 
+        /// <summary>코스를 배치할 때 획득음을 재생할 소스와 소리를 지정한다.</summary>
+        /// <param name="source">획득음을 재생할 2D 오디오 소스.</param>
+        /// <param name="clip">획득음.</param>
         internal void Configure(AudioSource source, AudioClip clip)
         {
             soundSource = source;

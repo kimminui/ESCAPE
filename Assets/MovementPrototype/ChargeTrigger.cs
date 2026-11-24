@@ -20,6 +20,11 @@ namespace Escape.MovementPrototype
             fired = false;
         }
 
+        /// <summary>코스를 배치할 때 돌진할 몬스터와 돌진 값을 지정한다.</summary>
+        /// <param name="target">돌진할 몬스터.</param>
+        /// <param name="windupSeconds">예고 시간(초).</param>
+        /// <param name="dashSeconds">돌진 시간(초).</param>
+        /// <param name="multiplier">돌진 중 추격 속도 배율.</param>
         internal void Configure(PrototypePursuer target, float windupSeconds, float dashSeconds, float multiplier)
         {
             pursuer = target;
