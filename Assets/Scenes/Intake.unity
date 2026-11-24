@@ -631,8 +631,8 @@ MonoBehaviour:
     barrier: {fileID: 21300000, guid: a0bd7174c724189aed297771938a5f77, type: 3}
     log: {fileID: 21300000, guid: b48cc86cc3e16bdc32e61ecdcb53da59, type: 3}
     logCover: {fileID: 21300000, guid: 80453ce16da3eaf5f4dc7f21e2c0a3d1, type: 3}
-    shutter: {fileID: 21300000, guid: cfbc3e88c04bdd1ea667f7e894d4addd, type: 3}
-    shutterCover: {fileID: 21300000, guid: 5022e513893438754653bf3aba9df874, type: 3}
+    shutter: {fileID: 21300000, guid: 33c399bff59abbaa248eb8e47b432016, type: 3}
+    shutterCover: {fileID: 21300000, guid: db2e612bd6f96ef96c0374e8487590d4, type: 3}
     platform: {fileID: 21300000, guid: 5ec08c11fef351fc34940225d846dae3, type: 3}
     slab: {fileID: 21300000, guid: 85fa1b4bf33518f25365a001b9ad4a19, type: 3}
     drain: {fileID: 21300000, guid: 024efc8d3de922755b3892fefebade5a, type: 3}
@@ -642,8 +642,8 @@ MonoBehaviour:
     lampOff: {fileID: 21300000, guid: a5b57a76bb6da04b6a16a231bd742a0f, type: 3}
     lampOn: {fileID: 21300000, guid: 65a3033eb331faee80295f295f70dc3c, type: 3}
     shoe: {fileID: 21300000, guid: 1f4bd2466b6f9ceba0c3a7cd70726ea5, type: 3}
-    checkpointOff: {fileID: 21300000, guid: 5a57d99e5c6cde91382ab7c346a61633, type: 3}
-    checkpointOn: {fileID: 21300000, guid: 26e7e819d29c403073cdec8ec467c40f, type: 3}
+    checkpointOff: {fileID: 21300000, guid: bef666c757a177a253603ae6f64e9632, type: 3}
+    checkpointOn: {fileID: 21300000, guid: 876dd14ee956ee140af9142cdc249ff8, type: 3}
     streetLight: {fileID: 21300000, guid: a3bb45284b187d5ccbfb5d5d823e00a2, type: 3}
     fence: {fileID: 21300000, guid: ceea64a7b7eb8a528a6911ca669271c1, type: 3}
   replacedObjects:
@@ -1133,7 +1133,6 @@ GameObject:
   m_Component:
   - component: {fileID: 398776070}
   - component: {fileID: 398776072}
-  - component: {fileID: 398776071}
   m_Layer: 0
   m_Name: Friend Actor
   m_TagString: Untagged
@@ -1156,21 +1155,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1291637080}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &398776071
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 398776069}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ef225e1cabaf2d74fa97c85583bad704, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Escape.MovementPrototype.SpriteLoop
-  frames: []
-  framesPerSecond: 8
-  loop: 1
 --- !u!212 &398776072
 SpriteRenderer:
   serializedVersion: 2
@@ -1473,11 +1457,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Escape.MovementPrototype.SpriteLoop
   frames:
-  - {fileID: 385226330763697666, guid: b4f189af11644ec1c7aeb71b13282b87, type: 3}
-  - {fileID: 850456414862133918, guid: b4f189af11644ec1c7aeb71b13282b87, type: 3}
-  - {fileID: 961847028521722904, guid: b4f189af11644ec1c7aeb71b13282b87, type: 3}
-  - {fileID: 1133695365851638662, guid: b4f189af11644ec1c7aeb71b13282b87, type: 3}
-  framesPerSecond: 10
+  - {fileID: 943055787144165730, guid: 96f1904b410ce7897de51bd9a2b82e7d, type: 3}
+  - {fileID: 722598755807398980, guid: 96f1904b410ce7897de51bd9a2b82e7d, type: 3}
+  - {fileID: 426742550402893773, guid: 96f1904b410ce7897de51bd9a2b82e7d, type: 3}
+  - {fileID: 777917243205719579, guid: 96f1904b410ce7897de51bd9a2b82e7d, type: 3}
+  framesPerSecond: 11
   loop: 1
 --- !u!212 &742989486
 SpriteRenderer:
@@ -1528,7 +1512,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 9
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 385226330763697666, guid: b4f189af11644ec1c7aeb71b13282b87, type: 3}
+  m_Sprite: {fileID: 943055787144165730, guid: 96f1904b410ce7897de51bd9a2b82e7d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1995,6 +1979,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1291637080}
   - component: {fileID: 1291637081}
+  - component: {fileID: 1291637083}
+  - component: {fileID: 1291637082}
   m_Layer: 0
   m_Name: Camp Opening
   m_TagString: Untagged
@@ -2043,53 +2029,56 @@ MonoBehaviour:
   chaseHud: {fileID: 65201741}
   openingLookAhead: -2.6
   skipOpening: 0
-  hero: {fileID: 1370214936}
-  friend: {fileID: 398776071}
-  monster: {fileID: 1712370623}
-  monsterEyes: {fileID: 46684427}
-  bush: {fileID: 292276540}
-  hat: {fileID: 1042220742}
-  embers: {fileID: 1921322482}
-  campfire: {fileID: 1137217627}
-  heroSit:
-  - {fileID: 1135666927942927688, guid: 3a17476131acafe4f1240f35c7c5083a, type: 3}
-  - {fileID: 1111645612789451687, guid: 3a17476131acafe4f1240f35c7c5083a, type: 3}
-  heroStartle:
-  - {fileID: 386249773862710908, guid: 5f76a5262855aa2bfad604d37fcfe2f5, type: 3}
-  - {fileID: 319725709569349520, guid: 5f76a5262855aa2bfad604d37fcfe2f5, type: 3}
-  heroStand:
-  - {fileID: 239490672701858022, guid: 5a03b020da40b83803f016c8d5009d5e, type: 3}
-  - {fileID: 125618003557631150, guid: 5a03b020da40b83803f016c8d5009d5e, type: 3}
-  - {fileID: 641870994866482771, guid: 5a03b020da40b83803f016c8d5009d5e, type: 3}
-  friendSit:
-  - {fileID: 263277372533205325, guid: 7cf7cfdb517f534d859fa0d71946c4f3, type: 3}
-  - {fileID: 820464845379063664, guid: 7cf7cfdb517f534d859fa0d71946c4f3, type: 3}
-  friendStartle:
-  - {fileID: 365628027208471752, guid: 2d062d4f185e8c2a39c2190888986ad1, type: 3}
-  - {fileID: 930398886973501288, guid: 2d062d4f185e8c2a39c2190888986ad1, type: 3}
-  monsterLurk:
-  - {fileID: 1049189383646127411, guid: a2e7b9953aff1959afd2c810a150840e, type: 3}
-  monsterLeap:
-  - {fileID: 522996290931685598, guid: b412107b80d3495b451543078743762d, type: 3}
-  - {fileID: 15449954041840093, guid: b412107b80d3495b451543078743762d, type: 3}
-  - {fileID: 449956446039238887, guid: b412107b80d3495b451543078743762d, type: 3}
-  - {fileID: 57653528639242389, guid: b412107b80d3495b451543078743762d, type: 3}
-  - {fileID: 1038901261366281968, guid: b412107b80d3495b451543078743762d, type: 3}
-  - {fileID: 1001087915371506005, guid: b412107b80d3495b451543078743762d, type: 3}
-  - {fileID: 663987780344814147, guid: b412107b80d3495b451543078743762d, type: 3}
-  - {fileID: 827203369954253486, guid: b412107b80d3495b451543078743762d, type: 3}
-  emberBurst:
-  - {fileID: 732768834678000228, guid: 7f773fbc6864d8b8bae420e8a99eff8c, type: 3}
-  - {fileID: 1107982290804525907, guid: 7f773fbc6864d8b8bae420e8a99eff8c, type: 3}
-  - {fileID: 304463132145901661, guid: 7f773fbc6864d8b8bae420e8a99eff8c, type: 3}
-  - {fileID: 1054335855929213114, guid: 7f773fbc6864d8b8bae420e8a99eff8c, type: 3}
-  - {fileID: 841643262787914499, guid: 7f773fbc6864d8b8bae420e8a99eff8c, type: 3}
-  - {fileID: 948426977785243891, guid: 7f773fbc6864d8b8bae420e8a99eff8c, type: 3}
+  director: {fileID: 1291637082}
+  heroActor: {fileID: 1370214934}
+  monsterActor: {fileID: 1712370622}
   ambience: {fileID: 374170737}
   chaseMusic: {fileID: 1582472206}
-  effects: {fileID: 1213590215}
-  rustleClip: {fileID: 8300000, guid: 2547ac4fd7e0925396b166837e9cd8f1, type: 3}
-  roarClip: {fileID: 8300000, guid: b2c4e6e6cd377bc1975af2d2e81839d9, type: 3}
+  hushAt: 4
+  hushedVolume: 0.3
+--- !u!320 &1291637082
+PlayableDirector:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1291637079}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_PlayableAsset: {fileID: 11400000, guid: f90f9de2b5f25b845a03b9624f3d8aea, type: 2}
+  m_InitialState: 0
+  m_WrapMode: 0
+  m_DirectorUpdateMode: 1
+  m_InitialTime: 0
+  m_SceneBindings:
+  - key: {fileID: 8100893304379724745, guid: f90f9de2b5f25b845a03b9624f3d8aea, type: 2}
+    value: {fileID: 1291637083}
+  - key: {fileID: -3524863865420769511, guid: f90f9de2b5f25b845a03b9624f3d8aea, type: 2}
+    value: {fileID: 1213590215}
+  m_ExposedReferences:
+    m_References: []
+--- !u!95 &1291637083
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1291637079}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1370214934
 GameObject:
   m_ObjectHideFlags: 0
@@ -2100,7 +2089,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1370214935}
   - component: {fileID: 1370214937}
-  - component: {fileID: 1370214936}
   m_Layer: 0
   m_Name: Hero Actor
   m_TagString: Untagged
@@ -2123,21 +2111,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1291637080}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1370214936
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1370214934}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ef225e1cabaf2d74fa97c85583bad704, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Escape.MovementPrototype.SpriteLoop
-  frames: []
-  framesPerSecond: 8
-  loop: 1
 --- !u!212 &1370214937
 SpriteRenderer:
   serializedVersion: 2
@@ -2588,7 +2561,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1712370622}
   - component: {fileID: 1712370624}
-  - component: {fileID: 1712370623}
   m_Layer: 0
   m_Name: Monster Actor
   m_TagString: Untagged
@@ -2612,21 +2584,6 @@ Transform:
   - {fileID: 46684426}
   m_Father: {fileID: 1291637080}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1712370623
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1712370621}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ef225e1cabaf2d74fa97c85583bad704, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Escape.MovementPrototype.SpriteLoop
-  frames: []
-  framesPerSecond: 8
-  loop: 1
 --- !u!212 &1712370624
 SpriteRenderer:
   serializedVersion: 2
@@ -2921,7 +2878,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1921322481}
   - component: {fileID: 1921322483}
-  - component: {fileID: 1921322482}
   m_Layer: 0
   m_Name: Embers
   m_TagString: Untagged
@@ -2944,21 +2900,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1291637080}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1921322482
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1921322480}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ef225e1cabaf2d74fa97c85583bad704, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Escape.MovementPrototype.SpriteLoop
-  frames: []
-  framesPerSecond: 8
-  loop: 1
 --- !u!212 &1921322483
 SpriteRenderer:
   serializedVersion: 2
