@@ -11,7 +11,7 @@ using Object = UnityEngine.Object;
 namespace Escape.MovementPrototype.Tests
 {
     /// <summary>
-    /// 지면·러너 콜라이더 생성 순서와 관계없이 접지 판정과 첫 점프가 같고, 발판 끝을 지난 뒤에는 접지로 보지 않는지 확인한다.
+    /// 지면·러너 콜라이더 생성 순서, 발판 끝, Intake 늪과 신발에 따른 접지와 이동을 확인한다.
     /// 프로토타입 스크립트는 Assembly-CSharp에 있어 테스트 어셈블리에서 직접 참조할 수 없으므로 리플렉션으로 다룬다.
     /// </summary>
     public sealed class GroundContactTests
@@ -28,6 +28,7 @@ namespace Escape.MovementPrototype.Tests
 
         private static readonly Type InputType = FindPrototypeType("PrototypeInput");
         private static readonly Type RunnerType = FindPrototypeType("PrototypeRunner");
+        private static readonly Type SpeedShoeType = FindPrototypeType("IntakeSpeedShoe");
 
         private readonly List<GameObject> spawnedObjects = new();
         private readonly List<ContactPoint2D> contacts = new();
@@ -125,6 +126,91 @@ namespace Escape.MovementPrototype.Tests
             Assert.Fail("러너가 발판 끝을 지나지 못했다.");
         }
 
+        [UnityTest]
+        public IEnumerator GroundedSwampAndPickups_MultiplyRefreshAndClearWhenJumpingOrExpiring()
+        {
+#if UNITY_EDITOR
+            PhysicsMaterial2D surface = UnityEditor.AssetDatabase.LoadAssetAtPath<PhysicsMaterial2D>(
+                "Assets/MovementPrototype/RunnerSurface.physicsMaterial2D");
+            Assert.IsNotNull(surface);
+            // 전체 Play Mode 테스트에서 열려 있는 프로토타입의 충돌체를 피한다.
+            const float courseStart = -100f;
+            CreateSolidBox("Floor", new Vector2(courseStart + 8f, -0.5f), new Vector2(40f, 1f)).sharedMaterial = surface;
+            CreateRunner(new Vector2(courseStart, 0.01f), RunSpeed);
+            bodyCollider.sharedMaterial = surface;
+            RunnerType.GetMethod("AddIntakeSwamp", InstanceMembers).Invoke(runner, new object[]
+            {
+                new Bounds(new Vector2(courseStart + 14f, -0.5f), new Vector2(24f, 1f))
+            });
+            BoxCollider2D firstShoe = PlaceSpeedShoe(courseStart + 1f);
+            BoxCollider2D secondShoe = PlaceSpeedShoe(courseStart + 4f);
+
+            yield return WaitFor(() => !firstShoe.enabled, "마른 길에서 첫 신발을 한 번 획득한다.");
+            yield return new WaitForFixedUpdate();
+            AssertSpeed(1.2f);
+            Assert.IsFalse(RunnerProperty<bool>("IsInSwamp"));
+            Assert.That(RunnerProperty<float>("SpeedBoostFraction"), Is.GreaterThan(0.95f));
+
+            yield return WaitFor(() => RunnerProperty<bool>("IsInSwamp"), "발이 늪 바닥에 닿는다.");
+            AssertSpeed(0.84f);
+            float remainingBeforeRefresh = RunnerProperty<float>("SpeedBoostFraction");
+
+            yield return WaitFor(() => !secondShoe.enabled, "효과가 남아 있는 동안 두 번째 신발을 획득한다.");
+            Assert.That(RunnerProperty<float>("SpeedBoostFraction"), Is.GreaterThan(remainingBeforeRefresh));
+            yield return new WaitForFixedUpdate();
+            AssertSpeed(0.84f);
+
+            QueueJump();
+            yield return new WaitForFixedUpdate();
+            Assert.That(body.linearVelocityY, Is.GreaterThan(8f));
+            Assert.IsFalse(RunnerProperty<bool>("IsInSwamp"));
+            AssertSpeed(1.2f);
+
+            yield return WaitFor(() => RunnerProperty<bool>("IsInSwamp"), "늪 바닥에 다시 착지한다.");
+            AssertSpeed(0.84f);
+            yield return WaitFor(() => RunnerProperty<float>("SpeedBoostFraction") == 0f, "신발 효과 시간이 끝난다.");
+            yield return new WaitForFixedUpdate();
+            AssertSpeed(0.7f);
+#else
+            Assert.Ignore("입력 액션 에셋은 에디터에서만 불러올 수 있다.");
+            yield break;
+#endif
+        }
+
+        private BoxCollider2D PlaceSpeedShoe(float x)
+        {
+            BoxCollider2D trigger = CreateSolidBox("Speed Shoe", new Vector2(x, 0.5f), new Vector2(0.4f, 0.5f));
+            trigger.isTrigger = true;
+            Component shoe = trigger.gameObject.AddComponent(SpeedShoeType);
+            SpeedShoeType.GetMethod("Configure", InstanceMembers).Invoke(shoe, new object[] { runner, null });
+            return trigger;
+        }
+
+        private static IEnumerator WaitFor(Func<bool> condition, string failure)
+        {
+            for (int step = 0; step < 100; step++)
+            {
+                if (condition())
+                {
+                    yield break;
+                }
+
+                yield return new WaitForFixedUpdate();
+            }
+
+            Assert.Fail(failure);
+        }
+
+        private void AssertSpeed(float multiplier)
+        {
+            Assert.That(body.linearVelocityX, Is.EqualTo(RunSpeed * multiplier).Within(0.04f));
+        }
+
+        private T RunnerProperty<T>(string name)
+        {
+            return (T)RunnerType.GetProperty(name, InstanceMembers).GetValue(runner);
+        }
+
         private IEnumerator WaitUntilGrounded()
         {
             const int maxPhysicsSteps = 50;
@@ -174,11 +260,13 @@ namespace Escape.MovementPrototype.Tests
             runnerObject.SetActive(true);
         }
 
-        private void CreateSolidBox(string name, Vector2 position, Vector2 size)
+        private BoxCollider2D CreateSolidBox(string name, Vector2 position, Vector2 size)
         {
             GameObject box = Spawn(name, active: true);
             box.transform.position = position;
-            box.AddComponent<BoxCollider2D>().size = size;
+            BoxCollider2D collider = box.AddComponent<BoxCollider2D>();
+            collider.size = size;
+            return collider;
         }
 
         private GameObject Spawn(string name, bool active)

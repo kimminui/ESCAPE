@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem.UI;
@@ -14,6 +15,7 @@ namespace Escape.MovementPrototype
         [SerializeField] private string nextSceneName;
 
         private Button button;
+        private Action stageAction;
         private int shownFrame;
         private bool waitingForSubmitRelease;
         private bool loading;
@@ -27,12 +29,20 @@ namespace Escape.MovementPrototype
         {
             shownFrame = Time.frameCount;
             waitingForSubmitRelease = true;
+            loading = false;
             button.onClick.AddListener(LoadStage);
         }
 
         private void OnDisable()
         {
             button.onClick.RemoveListener(LoadStage);
+        }
+
+        /// <summary>Intake 결과 버튼이 씬을 바꾸는 대신 현재 코스의 동작을 실행하도록 설정한다.</summary>
+        /// <param name="action">버튼이 실행할 동작. <c>null</c>이면 씬 이동을 사용한다.</param>
+        internal void SetStageAction(Action action)
+        {
+            stageAction = action;
         }
 
         private void LateUpdate()
@@ -69,6 +79,12 @@ namespace Escape.MovementPrototype
             }
 
             loading = true;
+            if (stageAction != null)
+            {
+                stageAction.Invoke();
+                return;
+            }
+
             string destination = string.IsNullOrEmpty(nextSceneName) ? gameObject.scene.name : nextSceneName;
             SceneManager.LoadSceneAsync(destination);
         }

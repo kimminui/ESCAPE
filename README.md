@@ -28,16 +28,16 @@ git clone https://github.com/kimminui/ESCAPE.git
 
 ## 3. 게임 실행
 
-Project 창에서 씬을 더블클릭해 연 뒤 상단의 **Play** 버튼(▶)을 누른다. Play를 누르면 러너가 바로 오른쪽으로 달리기 시작하고, 뒤에서 몬스터가 쫓아온다.
+Project 창에서 씬을 더블클릭해 연 뒤 상단의 **Play** 버튼(▶)을 누른다. 빌드는 `Intake.unity`에서 시작한다.
 
 | 씬 | 용도 |
 | --- | --- |
-| `Assets/Scenes/Intake.unity` | **실제 게임의 첫 스테이지.** 약 7분 코스다. 클리어하면 `NEXT STAGE [ENTER]`로 다음 스테이지로 간다. |
-| `Assets/Scenes/LiftShaft.unity` | 두 번째 스테이지. 계단형 발판이 많다. |
-| `Assets/Scenes/Filters.unity` | 세 번째 스테이지. 낮은 셔터가 많다. 클리어하면 `BACK TO INTAKE [ENTER]`로 첫 스테이지로 돌아간다. |
+| `Assets/Scenes/Intake.unity` | **실제 게임의 시작 씬.** 약 15초의 야영 오프닝 뒤 숲에서 도시까지 약 2분 20초 동안 추격이 이어진다. 마지막 철문 안으로 들어가면 재회 장면과 `REUNITED`가 표시된다. `PLAY AGAIN [ENTER]`로 오프닝부터 새로 시작한다. |
+| `Assets/Scenes/LiftShaft.unity` | Project 창에서 직접 열 수 있는 기존 계단형 코스다. 클리어하면 `NEXT STAGE [ENTER]`로 `Filters`를 연다. |
+| `Assets/Scenes/Filters.unity` | Project 창에서 직접 열 수 있는 기존 셔터 코스다. 클리어하면 `BACK TO INTAKE [ENTER]`로 `Intake`를 연다. |
 | `Assets/Scenes/MovementPrototype.unity` | **짧은 조작 검증용.** 상자 → 계단 → 낮은 셔터 → 출구로 끝나는 짧은 코스다. 다음 스테이지·재시작 버튼이 없으므로 다시 하려면 Play를 껐다 켠다. |
 
-몬스터에게 잡히면 `CAUGHT`가 표시된다. 스테이지 씬에서는 `TRY AGAIN [ENTER]`(Enter 키 또는 클릭)로 같은 스테이지를 다시 시작한다. 빌드에 포함된 씬 순서는 **File → Build Profiles**(Scene List)에서 확인할 수 있다.
+몬스터에게 잡히면 `CAUGHT`가 표시된다. Intake에서 `TRY AGAIN [ENTER]`를 누르면 도시 입구 체크포인트에 도달하기 전에는 첫 추격 지점에서, 도달한 뒤에는 도시 입구에서 다시 출발한다. 재시도는 추격부터 시작한다. `LiftShaft`와 `Filters`에서는 같은 버튼으로 해당 씬을 처음부터 다시 시작한다. 빌드에 포함된 씬 순서는 **File → Build Profiles**(Scene List)에서 확인할 수 있다.
 
 ## 4. 조작
 
@@ -73,3 +73,5 @@ Project 창에서 씬을 더블클릭해 연 뒤 상단의 **Play** 버튼(▶)�
 ## 6. 자동 테스트
 
 **Window → General → Test Runner**의 **PlayMode** 탭에서 `Escape.MovementPrototype.Tests`를 실행한다. 슬라이드 입력 처리(`SlideInputTests`)와 카메라 세로 추적(`CameraFollowTests`) 테스트가 들어 있다.
+
+`IntakeCheckpointTests`는 도시 입구 체크포인트를 통과하는 물리 단계에 포획돼도 재시도하면 도시 입구에서 출발하는지 확인한다.

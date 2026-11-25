@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 400000}
+  - component: {fileID: 3200000}
+  - component: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: IntakeCinematic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 100000}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!320 &3200000
+PlayableDirector:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_PlayableAsset: {fileID: 11400000, guid: 99e0e17bff4240cfba08486d33dfc3a5, type: 2}
+  m_InitialState: 0
+  m_WrapMode: 0
+  m_DirectorUpdateMode: 1
+  m_InitialTime: 0
+  m_SceneBindings: []
+  m_ExposedReferences:
+    m_References: []
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ad57a92a96d4f0f9b89f3cc79729e81, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::Escape.MovementPrototype.IntakeCinematic
+  spriteMaterial: {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  playerSeated:
+  - {fileID: 371068024527647341, guid: 4efa38cf66d704d3b2f75312198bb1d4, type: 3}
+  - {fileID: 826966611916255662, guid: 4efa38cf66d704d3b2f75312198bb1d4, type: 3}
+  playerStartled:
+  - {fileID: 287269251769798123, guid: 1dc54bf2ce6d47a28e510b64020da2ef, type: 3}
+  - {fileID: 251013750327668737, guid: 1dc54bf2ce6d47a28e510b64020da2ef, type: 3}
+  playerFirstStep:
+  - {fileID: 439275675558077168, guid: 33b66d2a249a6bfcf4305b5863ae83b4, type: 3}
+  - {fileID: 1080209941992262735, guid: 33b66d2a249a6bfcf4305b5863ae83b4, type: 3}
+  - {fileID: 819107006269043436, guid: 33b66d2a249a6bfcf4305b5863ae83b4, type: 3}
+  - {fileID: 41048643120748039, guid: 33b66d2a249a6bfcf4305b5863ae83b4, type: 3}
+  monsterReveal:
+  - {fileID: 507756434964787099, guid: c813089b403e87b512fa9ea952eed1ca, type: 3}
+  - {fileID: 1057303613761417489, guid: c813089b403e87b512fa9ea952eed1ca, type: 3}
+  - {fileID: 954178449762085784, guid: c813089b403e87b512fa9ea952eed1ca, type: 3}
+  - {fileID: 518263746674082737, guid: c813089b403e87b512fa9ea952eed1ca, type: 3}
+  - {fileID: 141986342088172638, guid: c813089b403e87b512fa9ea952eed1ca, type: 3}
+  friendCamp:
+  - {fileID: 960641816438785946, guid: e18044accdd33e2507b136dde73fc050, type: 3}
+  - {fileID: 149548186756080307, guid: e18044accdd33e2507b136dde73fc050, type: 3}
+  - {fileID: 503300232408651002, guid: e18044accdd33e2507b136dde73fc050, type: 3}
+  - {fileID: 656748268826771646, guid: e18044accdd33e2507b136dde73fc050, type: 3}
+  friendReunion:
+  - {fileID: 876363299578679131, guid: 58877dcb48429849574fc9c1c812e820, type: 3}
+  - {fileID: 999054959155152254, guid: 58877dcb48429849574fc9c1c812e820, type: 3}
+  - {fileID: 475150586929731131, guid: 58877dcb48429849574fc9c1c812e820, type: 3}
+  - {fileID: 223087964995519158, guid: 58877dcb48429849574fc9c1c812e820, type: 3}
+  - {fileID: 462147455808136749, guid: 58877dcb48429849574fc9c1c812e820, type: 3}
+  - {fileID: 726819125862043394, guid: 58877dcb48429849574fc9c1c812e820, type: 3}
+  - {fileID: 816026504558285248, guid: 58877dcb48429849574fc9c1c812e820, type: 3}
+  campfire:
+  - {fileID: 285017021286609321, guid: 4c8e9fd143561ce8d1432f77b441448a, type: 3}
+  - {fileID: 7238849426895608, guid: 4c8e9fd143561ce8d1432f77b441448a, type: 3}
+  - {fileID: 212087161031331758, guid: 4c8e9fd143561ce8d1432f77b441448a, type: 3}
+  - {fileID: 30560284898562701, guid: 4c8e9fd143561ce8d1432f77b441448a, type: 3}
+  embers:
+  - {fileID: 151391598261738040, guid: 11f3061079f0c6a1e33bc57f8be4b94b, type: 3}
+  - {fileID: 990996859705890941, guid: 11f3061079f0c6a1e33bc57f8be4b94b, type: 3}
+  - {fileID: 561087712400313694, guid: 11f3061079f0c6a1e33bc57f8be4b94b, type: 3}
+  - {fileID: 409830927899904343, guid: 11f3061079f0c6a1e33bc57f8be4b94b, type: 3}
+  - {fileID: 282072658874048149, guid: 11f3061079f0c6a1e33bc57f8be4b94b, type: 3}
+  - {fileID: 36741203525357750, guid: 11f3061079f0c6a1e33bc57f8be4b94b, type: 3}
+  - {fileID: 1076494786269608539, guid: 11f3061079f0c6a1e33bc57f8be4b94b, type: 3}
+  - {fileID: 108961473814709792, guid: 11f3061079f0c6a1e33bc57f8be4b94b, type: 3}
+  bush:
+  - {fileID: 979894424756261860, guid: 841ede5d322a983a7fe737195222b3cd, type: 3}
+  - {fileID: 76948477061899697, guid: 841ede5d322a983a7fe737195222b3cd, type: 3}
+  - {fileID: 958714223854685689, guid: 841ede5d322a983a7fe737195222b3cd, type: 3}
+  - {fileID: 500308645965976801, guid: 841ede5d322a983a7fe737195222b3cd, type: 3}
+  gate:
+  - {fileID: 352313126020014852, guid: 78b1a8da4f5abc1a8f7c9d66e54fcefb, type: 3}
+  - {fileID: 433025789337505808, guid: 78b1a8da4f5abc1a8f7c9d66e54fcefb, type: 3}
+  - {fileID: 606891273050833016, guid: 78b1a8da4f5abc1a8f7c9d66e54fcefb, type: 3}
+  - {fileID: 19923472722380439, guid: 78b1a8da4f5abc1a8f7c9d66e54fcefb, type: 3}
+  - {fileID: 908662197674478280, guid: 78b1a8da4f5abc1a8f7c9d66e54fcefb, type: 3}
+  - {fileID: 785587615742397384, guid: 78b1a8da4f5abc1a8f7c9d66e54fcefb, type: 3}
+  hat: {fileID: 21300000, guid: 229530c64b9687e9e0889468f631df0d, type: 3}
+  wind: {fileID: 8300000, guid: 0be5bde0561e9f31f877b6c5fed58909, type: 3}
+  crackle: {fileID: 8300000, guid: 145c20301e14f101f2e25419df47aafb, type: 3}
+  branchSnap: {fileID: 8300000, guid: d86abec492255ce5fee9ab979885970a, type: 3}
+  attackSound: {fileID: 8300000, guid: a98e03157978b5ad35355250e4a7b211, type: 3}
+  chaseMusic: {fileID: 8300000, guid: 7709bb9a7c1c518c7e7ded98eea963ed, type: 3}
+  gateClose: {fileID: 8300000, guid: 3b63aa7aa9ae84feb9fce2c1b4d6c401, type: 3}
+  monsterSteps: {fileID: 8300000, guid: d55e8c1255f47dfb1511268b12a2345d, type: 3}

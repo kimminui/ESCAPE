@@ -10,6 +10,13 @@ namespace Escape.MovementPrototype
         [SerializeField] private GameObject completionBanner;
 
         private SpriteRenderer spriteRenderer;
+        private bool isIntakeFinish;
+
+        /// <summary>같은 출구 판정을 Intake의 월드 엔딩에 연결한다.</summary>
+        internal void UseIntakeFinish()
+        {
+            isIntakeFinish = true;
+        }
 
         private void Awake()
         {
@@ -20,8 +27,11 @@ namespace Escape.MovementPrototype
         {
             if (other.TryGetComponent(out PrototypeRunner runner) && runner.TryFinish())
             {
-                spriteRenderer.sprite = openSprite;
-                completionBanner.SetActive(true);
+                if (!isIntakeFinish)
+                {
+                    spriteRenderer.sprite = openSprite;
+                    completionBanner.SetActive(true);
+                }
             }
         }
     }

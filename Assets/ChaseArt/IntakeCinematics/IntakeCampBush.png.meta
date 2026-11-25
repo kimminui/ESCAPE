@@ -1,0 +1,137 @@
+fileFormatVersion: 2
+guid: 841ede5d322a983a7fe737195222b3cd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 979894424756261860
+    second: IntakeCampBush_00
+  - first:
+      213: 76948477061899697
+    second: IntakeCampBush_01
+  - first:
+      213: 958714223854685689
+    second: IntakeCampBush_02
+  - first:
+      213: 500308645965976801
+    second: IntakeCampBush_03
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  isReadable: 0
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 0
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.020833333333333332}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  textureType: 8
+  textureShape: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    overridden: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IntakeCampBush_00
+      rect: {serializedVersion: 2, x: 0, y: 0, width: 120, height: 48}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833333333333332}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd30f9759f550319d2c2b3ae41cb20c0
+      internalID: 979894424756261860
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeCampBush_01
+      rect: {serializedVersion: 2, x: 120, y: 0, width: 120, height: 48}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833333333333332}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a9fb367cfaefc104ed804b1b8322899
+      internalID: 76948477061899697
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeCampBush_02
+      rect: {serializedVersion: 2, x: 240, y: 0, width: 120, height: 48}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833333333333332}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e42720e95364df09d3daa8709f95826
+      internalID: 958714223854685689
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IntakeCampBush_03
+      rect: {serializedVersion: 2, x: 360, y: 0, width: 120, height: 48}
+      alignment: 9
+      pivot: {x: 0.5, y: 0.020833333333333332}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7d805974ad07c971c97e413f71e7a35
+      internalID: 500308645965976801
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: f4863c474211b59d2d189dc812d13f97
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      IntakeCampBush_00: 979894424756261860
+      IntakeCampBush_01: 76948477061899697
+      IntakeCampBush_02: 958714223854685689
+      IntakeCampBush_03: 500308645965976801
+  assetBundleName:
+  assetBundleVariant:
