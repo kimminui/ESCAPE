@@ -32,6 +32,7 @@ namespace Escape.MovementPrototype
         [SerializeField] private AudioClip captureSound;
 
         private Camera viewCamera;
+        private Rigidbody2D runnerBody;
         private Vector2 startPosition;
         private Vector2 pursuerStart;
         private Phase phase;
@@ -42,6 +43,7 @@ namespace Escape.MovementPrototype
         private void Awake()
         {
             viewCamera = cameraFollow.GetComponent<Camera>();
+            runnerBody = runner.GetComponent<Rigidbody2D>();
         }
 
         private void OnEnable()
@@ -75,7 +77,8 @@ namespace Escape.MovementPrototype
                 return;
             }
 
-            float runnerX = runner.transform.position.x;
+            // 경계 통과와 포획이 같은 물리 단계에 일어나면 화면 위치는 아직 경계 앞에 보간될 수 있다.
+            float runnerX = runnerBody.position.x;
             if (!checkpointReached && runnerX >= IntakeCourse.CheckpointX)
             {
                 checkpointReached = true;
@@ -120,7 +123,7 @@ namespace Escape.MovementPrototype
             cameraFollow.enabled = true;
             hud.SetRunning(true);
             cinematic.SetChaseMusic(true);
-            UpdateChaseSignals(runner.transform.position.x);
+            UpdateChaseSignals(runnerBody.position.x);
         }
 
         private void StopChase()
